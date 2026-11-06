@@ -1,0 +1,23 @@
+<!--
+# Copyright ©, 2023, ECARX (Hubei) Technology Co., Ltd. All rights reserved.
+#
+# NOTICE: This file contains information which is confidential and proprietary to ECARX
+# (Hubei) Technology Co., Ltd. and/or other developers. No license to any intellectual
+# property rights contained within this file is either granted or implied except as may be
+# provided in an agreement with ECARX (Hubei) Technology Co., Ltd.
+#
+# Any unauthorized copying or distribution of content from this file in whole or in part
+# is prohibited.
+-->
+
+<manifest version="1.0" type="device">
+    <hal format="hidl">
+        <name>vendor.ecarx.venus.displaypower</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IDisplayPower</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+</manifest>

@@ -1,0 +1,14 @@
+{
+  "target": "emulator-5580 / drm_x86_64 / API 30",
+  "vehicle_accessed": false,
+  "repaired_bridge_sha256": "2b7dcae4985b9685534f0add12f8edbfd99b2d57e329ffbe0edf5a5730b19dc0",
+  "scope": "Android verification and diagnostic reflection behavior only; does not test ARM64 CDM or Netflix playback",
+  "broken": {
+    "exit_code": 1,
+    "output": "java.lang.VerifyError: Verifier rejected class dev.ex5.cdm.ProcessDiagnostics: void dev.ex5.cdm.ProcessDiagnostics.main(java.lang.String[]) failed to verify: void dev.ex5.cdm.ProcessDiagnostics.main(java.lang.String[]): [0x5A] register v0 has type Undefined but expected Reference: java.lang.Object (declaration of 'dev.ex5.cdm.ProcessDiagnostics' appears in /data/local/tmp/ex5-diagnostics-art/broken.dex)\n\tat dev.ex5.cdm.ProcessDiagnostics.resolve(ProcessDiagnostics.java:9)\n\tat dev.ex5.cdm.ProcessDiagnosticsCheck.check(ProcessDiagnosticsCheck.java:17)\n\tat dev.ex5.cdm.ProcessDiagnosticsCheck.main(ProcessDiagnosticsCheck.java:7)\n\tat com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)\n\tat com.android.internal.os.RuntimeInit.main(RuntimeInit.java:399)\n"
+  },
+  "repaired": {
+    "exit_code": 0,
+    "output": "Direct, nested, malformed and cyclic reflection diagnostics checks passed\n"
+  }
+}

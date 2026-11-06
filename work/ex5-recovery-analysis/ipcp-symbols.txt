@@ -1,0 +1,46 @@
+0000000000011538 t sprintf(char*, char const* pass_object_size1, ...)
+000000000000e7e0 t snprintf(char*, unsigned long pass_object_size1, char const*, ...)
+0000000000014d00 t snprintf(char*, unsigned long pass_object_size1, char const*, ...)
+000000000000d15c t snprintf(char*, unsigned long pass_object_size1, char const*, ...)
+0000000000011d78 t snprintf(char*, unsigned long pass_object_size1, char const*, ...)
+000000000000b00c t __emutls_unregister_key
+000000000000b000 t __on_dlclose
+000000000000b010 t __on_dlclose_late
+000000000000ed90 t accept_ready
+000000000000f934 t alarm_new_internal
+00000000000100e4 t alarm_queue_ready
+0000000000010328 t callback_dispatch
+000000000000ed60 t client_free
+000000000000be54 t dispatch_handler
+000000000001118c t entry_find
+0000000000011e20 t entry_free
+000000000000cb90 t fill_header
+000000000000e084 t get_waiting_for_ack_package
+000000000000de54 t handle_incoming_response
+0000000000012010 t inbound_data_waiting
+000000000000c1e0 t init_thread_pool
+0000000000012dcc t internal_dequeue_ready
+00000000000122e8 t internal_outbound_read_ready
+0000000000015744 t internal_read_ready
+0000000000015780 t internal_write_ready
+000000000000b910 t ipcp_do_xmit
+000000000000dca0 t notify_tmo
+000000000000d9ec t notify_upper_error
+000000000000fd90 t now
+000000000000e17c t on_task
+000000000000f538 t on_tcp_client_recovery
+000000000000b820 t packet_wrapper_free
+0000000000010440 t reschedule_root_alarm
+0000000000013b74 t run_reactor
+0000000000015904 t run_thread
+00000000000105d4 t schedule_next_instance
+000000000001108c t section_find
+0000000000010998 t section_free
+000000000000eebc t tcp_read_ready
+0000000000010434 t timer_callback
+000000000000da64 t timer_expired
+000000000000e384 t trigger_thread
+000000000000f09c t udp_read_ready
+000000000000dd1c t update_wfr_timer
+0000000000015ef8 t wakelock_initialize
+0000000000015db4 t work_queue_read_cb

@@ -1,0 +1,28 @@
+{
+  "xapk": "C:\\Users\\wasak\\Downloads\\Netflix_9.85.0+build+4+74576_APKPure.xapk",
+  "xapk_sha256": "412a06b01528b71dbaa2a161d111d25eab7b4428f073cef5a9f4818bb9ff9987",
+  "split_count": 20,
+  "all_splits_identical_to_supplied_xapk": true,
+  "sha256": {
+    "com.netflix.mediaclient.apk": "aa9ba19b62237015f9011db9ab21596c8135a553ffd20dc187c628fbfd336be9",
+    "config.ar.apk": "89ac43d87d445085f275a7023f90e3299fa723c01d9e9451836a7fd9728e4765",
+    "config.arm64_v8a.apk": "9a5c304aadd61f01e8d95e2f81c5d324f12fecfbceb23d8ffa026d04be6445b8",
+    "config.de.apk": "2835d7d803fb184621c1bbc006a869903372a3fd28a046dd2cc2216d2dea7a2b",
+    "config.en.apk": "c4984d59b2f34417a6dec0d0181ef09e87962c3280b401f94a1bdec48f2a53a4",
+    "config.es.apk": "8f05bbc272bc000523e79395223cd5026b1280f4db33d64a4f100d0f9991df1b",
+    "config.fr.apk": "2cfb935f7088731c24530b649faad02afe43d1d7983f166c2aacbbe330b5b874",
+    "config.hi.apk": "8ee4bf244b006206b3360495df05a7e3c03a51cf4021b4af3f185e79455165e0",
+    "config.in.apk": "29e1d757e731992555010dc29460a30c24b02360535cc68bead30d9c383d71df",
+    "config.it.apk": "05cba21f7ea7fe2db6114e83955bf06ee747057ec05caa5234d55079ed16c60e",
+    "config.ja.apk": "5576b49bd57fd93aa060221f88813090370ff74f61fe4752246433210cb6c8fb",
+    "config.ko.apk": "def2cad5f40cf1a24ed6d3308f58a1c8d9e63eb6c16427b03d276fe0d18ce1fe",
+    "config.my.apk": "335195911f8f94539f6211f14283d4e277d7e26378e97a43da39e26d0efee88c",
+    "config.pt.apk": "cd37dd93cc09f7ee381c6562455293ef621e937626bf74d6fcaf8c99a8a05676",
+    "config.ru.apk": "75227e767c82d707287eb39891d495366aed2ae8bb99ad246ab7e731eb09fa5b",
+    "config.th.apk": "e280336466e36341b0a95109f0cef862ac6c4bb718e704293bec4440f407ccdd",
+    "config.tr.apk": "02ceefbf006f3aa6580c072dfef9a8eec822f97dd76d0387a3f533ad1c22aaea",
+    "config.vi.apk": "7d568426016bee5bb4d59abe56cdc1fc608b33af3bedccb4d063d7bf1054b6d2",
+    "config.xxhdpi.apk": "f54d0297002360b9f371e7fb1d4cb385490987d31009434901e475f4eab2211a",
+    "config.zh.apk": "06732acc87bb50bf961797d3b3ec33e672196f2877df61f6f88e0def77d5d02c"
+  }
+}

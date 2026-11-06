@@ -1,0 +1,114 @@
+{
+  "media/stagefright/foundation/AString.h": {
+    "url": "https://raw.githubusercontent.com/LineageOS/android_frameworks_av/lineage-15.1/media/libstagefright/foundation/include/media/stagefright/foundation/AString.h",
+    "sha256": "d04c8b685d437b5ced09b018c265ced5031d8efa9a8faeb8cee272a54b0adc5e"
+  },
+  "utils/Errors.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/libutils/include/utils/Errors.h",
+    "sha256": "de2e6637bcb715fab116797fd2f8f800dc3c2d0c71451c3cf95b7ca23af7edfe"
+  },
+  "media/drm/DrmAPI.h": {
+    "url": "https://raw.githubusercontent.com/LineageOS/android_frameworks_native/lineage-15.1/headers/media_plugin/media/drm/DrmAPI.h",
+    "sha256": "77dbb8401cf08033aef5a96a70799882c929bd53bc586794a6d8bf311eec49e3"
+  },
+  "media/stagefright/foundation/ABase.h": {
+    "url": "https://raw.githubusercontent.com/LineageOS/android_frameworks_av/lineage-15.1/media/libstagefright/foundation/include/media/stagefright/foundation/ABase.h",
+    "sha256": "46c79ba4b6b26a776e8d79e104bdd628a0af395e1e9900dc509d69bb53b57a62"
+  },
+  "utils/Mutex.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/libutils/include/utils/Mutex.h",
+    "sha256": "cb64e2995393c1d5ef3391dc4dc082c828b409e5dc9785705dad0386c23f5c3e"
+  },
+  "utils/Timers.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/libutils/include/utils/Timers.h",
+    "sha256": "2bb6416ee7ca1ad5ec2f8abc11b9b18b4c1432e5ea0e2de6e8a7fa712a97688e"
+  },
+  "utils/Compat.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/libutils/include/utils/Compat.h",
+    "sha256": "64dc73025f359099a87bb82e54707b94687a6df75c18e666ba458068db5ceb08"
+  },
+  "utils/RefBase.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/libutils/include/utils/RefBase.h",
+    "sha256": "b0f6235a748244df25b0b490bb75f9e16bf75af72e6b6d9e68efd8067527efd3"
+  },
+  "utils/TypeHelpers.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/libutils/include/utils/TypeHelpers.h",
+    "sha256": "dcafb0b241b34f5a1d1f82b13245340223bf4c7cc8dbc643237e2602d6485359"
+  },
+  "utils/StrongPointer.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/libutils/include/utils/StrongPointer.h",
+    "sha256": "9f6662bd67abd2803be8ffe24fdc36483f551182921ff31cc6a74216b8d2112e"
+  },
+  "utils/LightRefBase.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/libutils/include/utils/LightRefBase.h",
+    "sha256": "25b146baaa67194c3a7d441c6b6ccaa1a1dd6aeee5f938046c20a7571d0f197a"
+  },
+  "utils/KeyedVector.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/libutils/include/utils/KeyedVector.h",
+    "sha256": "c6c8762c9ffdbcb6f617736f030ce9fc0d283f43de4eda264936e4eb8449bbf6"
+  },
+  "utils/SortedVector.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/libutils/include/utils/SortedVector.h",
+    "sha256": "b50a16ff2883bc03efc2e8f77149c32c357a969ba7800ffc4dd4a4474c488cec"
+  },
+  "utils/VectorImpl.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/libutils/include/utils/VectorImpl.h",
+    "sha256": "8e5ad3d424683f9b79a2e076f84e13323d2a67237a85631dc8b3e32e932f1896"
+  },
+  "utils/Vector.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/libutils/include/utils/Vector.h",
+    "sha256": "c9cae43d45d89f7ccadaba7b64a3b0c6a1cebb7a163400e5812e6667a3555777"
+  },
+  "log/log.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/liblog/include/log/log.h",
+    "sha256": "a8ba7f3f3a2a4f8a7d1da2d5be463affe45593f62243fe90660e9c87842e4fd9"
+  },
+  "log/uio.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/liblog/include/log/uio.h",
+    "sha256": "6ddd6da690e616e4864e2ff2dda3799ca16b2cede86eb11cf798ababcd1d25c7"
+  },
+  "log/log_time.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/liblog/include/log/log_time.h",
+    "sha256": "11578ba1b3e4afa91b175297206e7d0062aa9d6116f5243fce7123306791a66e"
+  },
+  "log/log_system.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/liblog/include/log/log_system.h",
+    "sha256": "d8202298dd4e1e69f6cb29b3c26fcf9ee96ed661a66cc1090445d7a6a24bc8bc"
+  },
+  "log/log_id.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/liblog/include/log/log_id.h",
+    "sha256": "e19d7d93a95dcb9a5095dfc416ca8a0edb5a823a5ae7d4572c7f999f74d58a81"
+  },
+  "android/log.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/liblog/include/android/log.h",
+    "sha256": "3fe5c55b09e37edf3b9acbf3338606e25c0435e4545a777f588da5ebc29030dd"
+  },
+  "log/log_safetynet.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/liblog/include/log/log_safetynet.h",
+    "sha256": "64402ffcea67167aa7ea51fdfd9c7ed06e28c1f2dbfc9012699eb6bf9bcbae1c"
+  },
+  "log/log_read.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/liblog/include/log/log_read.h",
+    "sha256": "b92fb6488e24196ae4f7964833ee525e1de6d9f400d6938542b0d046e513adc2"
+  },
+  "log/log_radio.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/liblog/include/log/log_radio.h",
+    "sha256": "eea42bba59036edc9ad58374a094342860cce7a92b8989ddcac7bbb6ad4e0d71"
+  },
+  "log/log_main.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/liblog/include/log/log_main.h",
+    "sha256": "1a2f0b683f113568e084507f432878c94a4d69ac7b0caf08780d5556a61972db"
+  },
+  "utils/String8.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/libutils/include/utils/String8.h",
+    "sha256": "29a831dd38336d508a0e80025e2c466a329a4511214efc8433d1d289d1e85d6f"
+  },
+  "utils/Unicode.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/libutils/include/utils/Unicode.h",
+    "sha256": "9c3797a6331e8d91fb88d2f31fee3870d072d122fd29d28102f5c7f53bd0fbba"
+  },
+  "utils/List.h": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_system_core/android-8.1.0_r1/libutils/include/utils/List.h",
+    "sha256": "4b8c75af7e7136f4c7e7fe6e3495e570a0c0911d79185f8e3a8a6eb10c0825cd"
+  }
+}

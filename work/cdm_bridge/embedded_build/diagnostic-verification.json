@@ -1,0 +1,41 @@
+{
+  "apk": "C:\\Users\\wasak\\Documents\\Codex\\2026-09-26\\new-chat-2\\work\\cdm_bridge\\embedded_build\\Netflix-9.85-CDM-diagnostic-arm64.apk",
+  "size": 64926467,
+  "sha256": "982f8f7b5f418cc139ea9f846d47695f8e9326b3de96129a2a3598bed8da62a9",
+  "signature_verification": "Verifies\nVerified using v1 scheme (JAR signing): false\nVerified using v2 scheme (APK Signature Scheme v2): false\nVerified using v3 scheme (APK Signature Scheme v3): true\nVerified using v3.1 scheme (APK Signature Scheme v3.1): false\nVerified using v4 scheme (APK Signature Scheme v4): false\nVerified for SourceStamp: false\nNumber of signers: 1\nSigner #1 certificate DN: CN=Local Netflix CDM Experiment\nSigner #1 certificate SHA-256 digest: ba0205027826cddacfef779d64b3ac90aa0c5ec9463c165d5f7acdf8adb7f7d5\nSigner #1 certificate SHA-1 digest: 643722798ddfb5d3a90d8ab10e4fe512d439d0d1\nSigner #1 certificate MD5 digest: 43abd2093f1633ebead82b3743d96283\nSigner #1 key algorithm: RSA\nSigner #1 key size (bits): 2048\nSigner #1 public key SHA-256 digest: aa6bfd75f6e5d021ee0faa5868ad5e399f7df0be4796779ab72d7fde82db5659\nSigner #1 public key SHA-1 digest: 1c13f0ae127484587ad9af87f19f695fc5d04e3e\nSigner #1 public key MD5 digest: d78f46d1352d1035f4233d2fae1ae0d9\n",
+  "dex_files": [
+    "classes.dex",
+    "classes2.dex",
+    "classes3.dex",
+    "classes4.dex",
+    "classes5.dex",
+    "classes6.dex"
+  ],
+  "added_libraries": [
+    "libbase.so",
+    "libc++.so",
+    "libcgrouprc.so",
+    "libcutils.so",
+    "libnetflixcdm.so",
+    "libprocessgroup.so",
+    "libprotobuf-cpp-lite.so",
+    "libstagefright_foundation.so",
+    "libutils.so",
+    "libvndksupport.so",
+    "libwvdrmengine.so"
+  ],
+  "missing_bridge_symbols": [],
+  "playback_verified": false,
+  "device_install_verified": true,
+  "scope": "Installed on USB Geely EX5 Android 11 user 11; both warm and cold startup tests exited before login. Structural checks do not establish playback.",
+  "limitations": [
+    "L3 software decoding only; rejects secure-decoder requirements",
+    "Legacy CDM offline-license inventory APIs are unavailable",
+    "Local signing certificate differs from Netflix original"
+  ],
+  "stable_startup_verified": false,
+  "device_evidence": [
+    "../vehicle_test/launch-20260929-211843.json",
+    "../vehicle_test/launch-20260929-211917.json"
+  ]
+}

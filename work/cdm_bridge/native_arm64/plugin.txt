@@ -1,0 +1,14 @@
+LIBRARY_LOADED
+FACTORY_CREATED
+PRIVATE_STORAGE=false
+WIDEVINE_UUID=true
+INVALID_UUID_REJECTED=true
+PLUGIN_STATUS=0
+PLUGIN_CREATED=true
+Netflix license and playback are not tested.
+linker: Warning: failed to find generated linker configuration from "/linkerconfig/ld.config.txt"
+WARNING: linker: Warning: failed to find generated linker configuration from "/linkerconfig/ld.config.txt"
+09-29 05:35:17.626     1     1 D WVCdm   : Instantiating CDM.
+09-29 05:35:17.675     1     1 D RefBase : RefBase: Explicit destruction, weak count = 0 (in 0xb4007770c4807cb0)
+09-29 05:35:17.676     1     1 W RefBase : CallStack::getCurrentInternal not linked, returning null
+09-29 05:35:17.678     1     1 W RefBase : CallStack::logStackInternal not linked

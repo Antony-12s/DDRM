@@ -1,0 +1,10 @@
+ota-property-files=payload_metadata.bin:4151:149709,payload.bin:4151:2325718071,payload_properties.txt:2325722280:156,custom.txt:4080:24,apex_info.pb:2083:1253,care_map.pb:3383:651,metadata:69:744,metadata.pb:881:1154                              
+ota-required-cache=0
+ota-streaming-property-files=payload.bin:4151:2325718071,payload_properties.txt:2325722280:156,custom.txt:4080:24,apex_info.pb:2083:1253,care_map.pb:3383:651,metadata:69:744,metadata.pb:881:1154                                
+ota-type=AB
+post-build=qti/lito/lito:15/AQ3A.241126.002/eng.zhangz.00000000.000000:user/release-keys
+post-build-incremental=eng.zhangz.00000000.000000
+post-sdk-level=35
+post-security-patch-level=2024-09-05
+post-timestamp=1766679371
+pre-device=lito

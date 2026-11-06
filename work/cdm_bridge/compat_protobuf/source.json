@@ -1,0 +1,7 @@
+{
+  "repository": "LineageOS/android_hardware_lineage_compat",
+  "commit": "9e8811a297036c370f7643813a3c733f6e442d86",
+  "url": "https://raw.githubusercontent.com/LineageOS/android_hardware_lineage_compat/9e8811a297036c370f7643813a3c733f6e442d86/vndk/v29/arm64/libprotobuf-cpp-lite.so",
+  "sha256": "cf168bb34ccf1d723852bfcca94b364de051733b2d9210159b9ffac7e0543958",
+  "bytes": 279752
+}

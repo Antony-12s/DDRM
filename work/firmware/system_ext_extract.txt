@@ -1,0 +1,43 @@
+
+7-Zip 26.02 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-06-25
+
+Scanning the drive for archives:
+1 file, 621572096 bytes (593 MiB)
+
+Extracting archive: C:\Users\wasak\Documents\Codex\2026-09-26\new-chat-2\work\firmware\partitions\system_ext.img
+
+WARNINGS:
+There are data after the end of archive
+
+--
+Path = C:\Users\wasak\Documents\Codex\2026-09-26\new-chat-2\work\firmware\partitions\system_ext.img
+Type = Ext
+WARNINGS:
+There are data after the end of archive
+Physical Size = 611680256
+Tail Size = 9891840
+Cluster Size = 4096
+Free Space = 1884160
+Modified = 2009-01-01 07:00:00
+Created = 2009-01-01 07:00:00
+Last Check Time = 2009-01-01 07:00:00
+Host OS = Linux
+Revision = 1
+inode Size = 256
+Code Page = UTF-8
+Label = system_ext
+Last Mounted = /system_ext
+ID = 224ef8ca794852d194943a8b314447dd
+Characteristics = EXT_ATTR DIR_INDEX
+Incompatible Features = FILETYPE EXTENTS
+Readonly-compatible Features = SPARSE_SUPER LARGE_FILE HUGE_FILE GDT_CSUM DIR_NLINK EXTRA_ISIZE 0x4000
+Written KiB = 639245
+
+Everything is Ok
+
+Archives with Warnings: 1
+
+Warnings: 1
+Files: 29
+Size:       319113
+Compressed: 621572096

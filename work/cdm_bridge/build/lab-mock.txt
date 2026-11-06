@@ -1,0 +1,9 @@
+Mode: LAB MOCK â€” not Widevine
+ABI: [x86_64, x86]
+Android: 11
+LIBRARY_LOADED
+FACTORY_CREATED
+PRIVATE_STORAGE=false
+WIDEVINE_UUID=true
+INVALID_UUID_REJECTED=true
+No content license was requested; Netflix playback is not tested.

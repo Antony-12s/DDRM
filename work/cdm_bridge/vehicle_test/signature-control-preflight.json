@@ -1,0 +1,27 @@
+{
+  "changes": "APK signing identity and source stamp only; all entries except exact signature metadata match the supplied original",
+  "signer_sha256": "ba0205027826cddacfef779d64b3ac90aa0c5ec9463c165d5f7acdf8adb7f7d5",
+  "split_sha256": {
+    "com.netflix.mediaclient.apk": "1a8e3f2f99212daa16edb689c23e83e7ff6185607060d99e015b6a7eccfacb10",
+    "config.ar.apk": "27bbe68b6110833886664963872fc7d0fa6abca22e9bd58a02bb9f3a7a0d1aa7",
+    "config.arm64_v8a.apk": "97693c31502e295576497aa1de30c28920cc35abf030d3a6ec0f85ba8c41b529",
+    "config.de.apk": "b41974736d6b998671250285dace2f59cdfec3472ea7fb679cad1963284c9bca",
+    "config.en.apk": "6c83253aa30f3e2855edeeeef043c6c7ea523b266a79fd81c11099c9b85cb3e0",
+    "config.es.apk": "1b6c683acf23b20a2e18f7cbcf3221f95067bf84be1cdcdf3696ec3a287003e9",
+    "config.fr.apk": "b6b174778b5d846bda66737aa544945d663a87298a5d22215b1072202ce6c031",
+    "config.hi.apk": "c81ea23e9e13cd4f176fbd54387093dc77e36a12e07400a7c437b99b550d053b",
+    "config.in.apk": "7f9b16eccc8d92719f5243d7e67736787c1f3641b4b72c59335539710fc42e83",
+    "config.it.apk": "81534f3f427e692dcbb787217069778d8551884bcf8299fa5b0c09f86dc33411",
+    "config.ja.apk": "6b7ea7f46b014e0660a5a471fa5791b4b2caa05123aab645e8a3dad03b673db9",
+    "config.ko.apk": "14e6dd939df11b20824dde540744bb297ed7139697cbc9813d34ff3ffe42368d",
+    "config.my.apk": "7472bb9af7f51369b5bd7e060e556365b4f6e1786d71b42ed85f3fd8a263a208",
+    "config.pt.apk": "e25a6083a86b51b596acafe3f9b6db03b8c7af76bd4dfeab693be5f152ae1b43",
+    "config.ru.apk": "26ea255859fc108a5e5ec17d965e1707a9af3380969b44142883190740e10d8c",
+    "config.th.apk": "3cb64c5a0ba8aae00203db055a350267d4c8bd5bf0a7b26ae6c89570300348d7",
+    "config.tr.apk": "b8ccabf832f18bbe02012cc402724ce3fa5f34daa331e973629c13711493edce",
+    "config.vi.apk": "3fe900fbd1682b367bc07adce362d2fd0eae11781cfbcbfefc6bb6417523fe30",
+    "config.xxhdpi.apk": "25785339b661222cd73ab1422709a15f9d9d174a907641351e228f1e524db369",
+    "config.zh.apk": "5b39fef4777a6730ab0dc4ad11c6adca1ad26c2bb3fb27ee3953cdcd3732cae0"
+  },
+  "playback_verified": false
+}

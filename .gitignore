@@ -1,0 +1,35 @@
+# Large binaries, disk images, archives, installers: keep local only
+*.img
+*.qcow2
+*.zip
+*.xapk
+*.apk
+*.apks
+*.dex
+*.so
+*.a
+*.o
+*.exe
+*.dll
+*.dylib
+*.jar
+*.iso
+*.bin
+*.ram
+# Signing keys and keystores: never commit
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+# Local source data and outputs (inputs are originals)
+inputs/
+outputs/
+work/cdm_bridge/lab_x86_64/
+work/cdm_bridge/tools/
+work/firmware/partitions/
+work/netflix_9_85/
+__pycache__/
+*.pyc
+.DS_Store
+*.apex

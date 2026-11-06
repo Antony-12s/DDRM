@@ -1,0 +1,100 @@
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 2026-09-29 21:32:36.730
+  package: com.netflix.mediaclient
+    Historical Process Exit for userId=1110208
+        ApplicationExitInfo #0:
+          timestamp=2026-09-29 21:34:55.730
+          pid=18751
+          realUid=1110208
+          packageUid=1110208
+          definingUid=1110208
+          user=11
+          process=com.netflix.mediaclient
+          reason=2 (SIGNALED)
+          status=9
+          importance=100
+          pss=0.00
+          rss=0.00
+          description=null
+          state=empty
+          trace=null
+        ApplicationExitInfo #1:
+          timestamp=2026-09-29 21:34:50.588
+          pid=30520
+          realUid=1190000
+          packageUid=1110208
+          definingUid=1110208
+          user=11
+          process=com.netflix.mediaclient:d:o.dTU
+          reason=13 (OTHER KILLS BY SYSTEM)
+          status=0
+          importance=300
+          pss=0.00
+          rss=0.00
+          description=isolated not needed
+          state=empty
+          trace=null
+        ApplicationExitInfo #2:
+          timestamp=2026-09-29 21:33:54.453
+          pid=18749
+          realUid=1110208
+          packageUid=1110208
+          definingUid=1110208
+          user=11
+          process=com.netflix.mediaclient
+          reason=2 (SIGNALED)
+          status=9
+          importance=100
+          pss=0.00
+          rss=0.00
+          description=null
+          state=empty
+          trace=null
+        ApplicationExitInfo #3:
+          timestamp=2026-09-29 21:33:48.238
+          pid=29211
+          realUid=1190000
+          packageUid=1110208
+          definingUid=1110208
+          user=11
+          process=com.netflix.mediaclient:d:o.dTU
+          reason=13 (OTHER KILLS BY SYSTEM)
+          status=0
+          importance=300
+          pss=0.00
+          rss=0.00
+          description=isolated not needed
+          state=empty
+          trace=null
+        ApplicationExitInfo #4:
+          timestamp=2026-09-29 21:33:33.559
+          pid=18748
+          realUid=1110208
+          packageUid=1110208
+          definingUid=1110208
+          user=11
+          process=com.netflix.mediaclient
+          reason=2 (SIGNALED)
+          status=9
+          importance=400
+          pss=0.00
+          rss=0.00
+          description=null
+          state=empty
+          trace=null
+        ApplicationExitInfo #5:
+          timestamp=2026-09-29 21:33:27.751
+          pid=28697
+          realUid=1190000
+          packageUid=1110208
+          definingUid=1110208
+          user=11
+          process=com.netflix.mediaclient:d:o.dTU
+          reason=13 (OTHER KILLS BY SYSTEM)
+          status=0
+          importance=300
+          pss=0.00
+          rss=0.00
+          description=isolated not needed
+          state=empty
+          trace=null

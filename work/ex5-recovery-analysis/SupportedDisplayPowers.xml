@@ -1,0 +1,25 @@
+<!--
+ Copyright ©, 2023, ECARX (Hubei) Technology Co., Ltd. All rights reserved.
+
+ NOTICE: This file contains information which is confidential and proprietary to ECARX
+ (Hubei) Technology Co., Ltd. and/or other developers. No license to any intellectual
+ property rights contained within this file is either granted or  mplied except as may be
+ provided in an agreement with ECARX (Hubei) Technology Co., Ltd.
+ Any unauthorized copying or distribution of content from this file in whole or in part
+ is prohibited.
+-->
+
+<displayPowers>
+
+  <displayPower>
+    <displayId>CSD</displayId>
+    <control>
+      <on>0</on>
+      <off>1</off>
+      <offWithTouch>1</offWithTouch>
+    </control>
+    <displayStatePath>/sys/class/backlight/csd_backlight/bl_power</displayStatePath>
+    <actualStatePath>/sys/class/backlight/csd_backlight/bl_power</actualStatePath>
+  </displayPower>
+
+</displayPowers>

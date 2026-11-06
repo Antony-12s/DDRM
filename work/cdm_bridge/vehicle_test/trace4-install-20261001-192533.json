@@ -1,0 +1,14 @@
+{
+  "tested_at": "2026-10-01T19:25:33.386598+07:00",
+  "serial": "290111c653300038",
+  "model": "Geely EX5",
+  "user": 11,
+  "before_sha256": "457f3e297b044313c4c4ae39f2d1ec8ea3d1c8e8f8bc909b36eaa45f37108bf0",
+  "apk": "D:\\Project\\DDRM\\outputs\\Netflix-9.85-EX5-Pixel5-trace4.apk",
+  "installed_sha256": "3d68230bc38da0148e6a56a5616bcafbc524793a084306759f2b3192c0b63fc6",
+  "installed_path": "/data/app/~~lCjoMzzXXP41hTVIuCS5WA==/com.netflix.mediaclient-3LBMmcE1BqCWNl2fCn8y0Q==/base.apk",
+  "replace_install": "Performing Incremental Install\nPerforming Streamed Install\nSuccess",
+  "installed_sha256_matches": true,
+  "uninstall_or_clear_data": false,
+  "root_or_system_changes": false
+}

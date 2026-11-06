@@ -1,0 +1,36 @@
+{
+  "engine": "work\\firmware\\files\\vendor\\lib64\\mediadrm\\libwvdrmengine.so",
+  "providers": [
+    "work\\cdm_bridge\\vndk30_files\\lib64\\libc++.so",
+    "work\\cdm_bridge\\vndk30_files\\lib64\\libcutils.so",
+    "work\\cdm_bridge\\vndk30_files\\lib64\\libstagefright_foundation.so",
+    "work\\cdm_bridge\\vndk30_files\\lib64\\libutils.so",
+    "work\\cdm_bridge\\system_files\\system\\lib64\\libprotobuf-cpp-lite.so",
+    "C:\\Users\\wasak\\AppData\\Local\\Android\\Sdk\\ndk\\29.0.14206865\\toolchains\\llvm\\prebuilt\\windows-x86_64\\sysroot\\usr\\lib\\aarch64-linux-android\\30\\libc.so",
+    "C:\\Users\\wasak\\AppData\\Local\\Android\\Sdk\\ndk\\29.0.14206865\\toolchains\\llvm\\prebuilt\\windows-x86_64\\sysroot\\usr\\lib\\aarch64-linux-android\\30\\libm.so",
+    "C:\\Users\\wasak\\AppData\\Local\\Android\\Sdk\\ndk\\29.0.14206865\\toolchains\\llvm\\prebuilt\\windows-x86_64\\sysroot\\usr\\lib\\aarch64-linux-android\\30\\libdl.so",
+    "C:\\Users\\wasak\\AppData\\Local\\Android\\Sdk\\ndk\\29.0.14206865\\toolchains\\llvm\\prebuilt\\windows-x86_64\\sysroot\\usr\\lib\\aarch64-linux-android\\30\\liblog.so"
+  ],
+  "required_symbols": 287,
+  "missing_symbols": [
+    "_ZN6google8protobuf11MessageLiteD2Ev",
+    "_ZN6google8protobuf18GoogleOnceInitImplEPlPNS0_7ClosureE",
+    "_ZN6google8protobuf2io16CodedInputStream26ReadLittleEndian64FallbackEPy",
+    "_ZN6google8protobuf2io17CodedOutputStream12VarintSize64Ey",
+    "_ZN6google8protobuf2io17CodedOutputStream20VarintSize32FallbackEj",
+    "_ZN6google8protobuf2io17CodedOutputStream21WriteVarint32SlowPathEj",
+    "_ZN6google8protobuf2io17CodedOutputStream8WriteRawEPKvi",
+    "_ZN6google8protobuf2io17CodedOutputStreamC1EPNS1_20ZeroCopyOutputStreamEb",
+    "_ZN6google8protobuf2io22LazyStringOutputStreamC1EPNS0_14ResultCallbackIPNSt3__112basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEEEE",
+    "_ZN6google8protobuf2io22LazyStringOutputStreamD1Ev",
+    "_ZN6google8protobuf5Arena11AddListNodeEPvPFvS2_E",
+    "_ZN6google8protobuf5Arena15AllocateAlignedEPKSt9type_infom",
+    "_ZN6google8protobuf8internal13empty_string_E",
+    "_ZN6google8protobuf8internal14ArenaStringPtr17AssignWithDefaultEPKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEES2_",
+    "_ZN6google8protobuf8internal14WireFormatLite10WriteInt64EixPNS0_2io17CodedOutputStreamE",
+    "_ZN6google8protobuf8internal14WireFormatLite11WriteUInt64EiyPNS0_2io17CodedOutputStreamE",
+    "_ZN6google8protobuf8internal15InitEmptyStringEv",
+    "_ZN6google8protobuf8internal23empty_string_once_init_E"
+  ],
+  "scope": "Direct dependency symbol coverage only; no runtime or transitive ABI proof"
+}

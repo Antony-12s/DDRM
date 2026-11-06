@@ -1,0 +1,6 @@
+classes.dex: 425 diagnostic calls; original reflection calls retained
+classes2.dex: 789 diagnostic calls; original reflection calls retained
+classes3.dex: 433 diagnostic calls; original reflection calls retained
+classes4.dex: 742 diagnostic calls; original reflection calls retained
+classes5.dex: 482 diagnostic calls; original reflection calls retained
+Adapter linkage verified: 2933 calls, 44 method signatures

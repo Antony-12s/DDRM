@@ -1,0 +1,10 @@
+service vendor.ddrm-widevine /system/bin/unshare -m /system/bin/sh /vendor/etc/ddrm-widevine/boot-hal.sh
+    interface android.hardware.drm@1.0::ICryptoFactory widevine
+    interface android.hardware.drm@1.0::IDrmFactory widevine
+    interface android.hardware.drm@1.1::ICryptoFactory widevine
+    interface android.hardware.drm@1.1::IDrmFactory widevine
+    class hal
+    user root
+    group root system media mediadrm
+    seclabel u:r:su:s0
+    oneshot

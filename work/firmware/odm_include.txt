@@ -1,0 +1,2 @@
+etc/build.prop
+etc/vintf/manifest.xml

@@ -1,0 +1,15 @@
+etc/build.prop
+etc/selinux/product_file_contexts
+etc/selinux/product_hwservice_contexts
+etc/selinux/product_keystore2_key_contexts
+etc/selinux/product_property_contexts
+etc/selinux/product_seapp_contexts
+etc/selinux/product_sepolicy.cil
+etc/selinux/product_service_contexts
+etc/selinux/mapping/202404.cil
+etc/selinux/mapping/29.0.cil
+etc/selinux/mapping/30.0.cil
+etc/selinux/mapping/31.0.cil
+etc/selinux/mapping/32.0.cil
+etc/selinux/mapping/33.0.cil
+etc/selinux/mapping/34.0.cil

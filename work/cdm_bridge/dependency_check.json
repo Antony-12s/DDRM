@@ -1,0 +1,161 @@
+{
+  "libraries": {
+    "libwvdrmengine.so": {
+      "path": "D:\\Project\\DDRM\\work\\firmware\\files\\vendor\\lib64\\mediadrm\\libwvdrmengine.so",
+      "sha256": "fc88508274ae1ad9c821dfef61325787a675acc14ae9cb856fb39878adf11e4e",
+      "bits": 64,
+      "machine": 183,
+      "needed": [
+        "libcutils.so",
+        "liblog.so",
+        "libprotobuf-cpp-lite.so",
+        "libstagefright_foundation.so",
+        "libutils.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "libc++.so": {
+      "path": "D:\\Project\\DDRM\\work\\cdm_bridge\\vndk30_files\\lib64\\libc++.so",
+      "sha256": "c11b1dde676a67cfbc27c8f3c47a5132959e477a12b96f23bb1fb09d66f40dd9",
+      "bits": 64,
+      "machine": 183,
+      "needed": [
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "libutils.so": {
+      "path": "D:\\Project\\DDRM\\work\\cdm_bridge\\vndk30_files\\lib64\\libutils.so",
+      "sha256": "8a214952c74211d24913257f9f30dac04609d0a42c047c0f2970975a7d54df56",
+      "bits": 64,
+      "machine": 183,
+      "needed": [
+        "libcutils.so",
+        "liblog.so",
+        "libprocessgroup.so",
+        "libvndksupport.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "libvndksupport.so": {
+      "path": "D:\\Project\\DDRM\\work\\cdm_bridge\\build\\arm64-v8a\\libvndksupport.so",
+      "sha256": "3822322e38d5a07f7bafd13d93b4dbe1cb0c6b6d04e3d6c663ad103c1a2bea25",
+      "bits": 64,
+      "machine": 183,
+      "needed": [
+        "libdl.so",
+        "libm.so",
+        "libc.so"
+      ]
+    },
+    "libprocessgroup.so": {
+      "path": "D:\\Project\\DDRM\\work\\cdm_bridge\\vndk30_files\\lib64\\libprocessgroup.so",
+      "sha256": "4671c51375ad5a421af35a7dc3eb22f464f1fda8246632e4403df19276c6eb46",
+      "bits": 64,
+      "machine": 183,
+      "needed": [
+        "libbase.so",
+        "libcgrouprc.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "libcgrouprc.so": {
+      "path": "D:\\Project\\DDRM\\work\\cdm_bridge\\system_files\\system\\lib64\\libcgrouprc.so",
+      "sha256": "f7138bb35222d77f8265d9df50488d372b1880cc4433953e8cf1ab1fa678636d",
+      "bits": 64,
+      "machine": 183,
+      "needed": [
+        "libbase.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "libbase.so": {
+      "path": "D:\\Project\\DDRM\\work\\cdm_bridge\\vndk30_files\\lib64\\libbase.so",
+      "sha256": "70f3f1b58a36aba2420882c8b86a58be4b90c50f2e0829ca7c44a998967d76bf",
+      "bits": 64,
+      "machine": 183,
+      "needed": [
+        "liblog.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "libcutils.so": {
+      "path": "D:\\Project\\DDRM\\work\\cdm_bridge\\vndk30_files\\lib64\\libcutils.so",
+      "sha256": "0031d87c283735ac3ab2241f5d214d6c460ac9881a02660588b6b912d5537295",
+      "bits": 64,
+      "machine": 183,
+      "needed": [
+        "liblog.so",
+        "libbase.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "libstagefright_foundation.so": {
+      "path": "D:\\Project\\DDRM\\work\\cdm_bridge\\vndk30_files\\lib64\\libstagefright_foundation.so",
+      "sha256": "060ec055a6d4cb5b893d4606953769297c6f6dfcee16490e9410f46b39c4ac29",
+      "bits": 64,
+      "machine": 183,
+      "needed": [
+        "libutils.so",
+        "libcutils.so",
+        "liblog.so",
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    },
+    "libprotobuf-cpp-lite.so": {
+      "path": "D:\\Project\\DDRM\\work\\cdm_bridge\\compat_protobuf\\libprotobuf-cpp-lite.so",
+      "sha256": "cf168bb34ccf1d723852bfcca94b364de051733b2d9210159b9ffac7e0543958",
+      "bits": 64,
+      "machine": 183,
+      "needed": [
+        "libc++.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ]
+    }
+  },
+  "public_system_libraries": [
+    "libc.so",
+    "libdl.so",
+    "liblog.so",
+    "libm.so",
+    "libz.so"
+  ],
+  "missing_strong_symbols": {
+    "libwvdrmengine.so": [],
+    "libc++.so": [],
+    "libutils.so": [],
+    "libvndksupport.so": [],
+    "libprocessgroup.so": [],
+    "libcgrouprc.so": [],
+    "libbase.so": [],
+    "libcutils.so": [],
+    "libstagefright_foundation.so": [],
+    "libprotobuf-cpp-lite.so": []
+  },
+  "liblog_export_source": "Donor system/lib64/liblog.so; not bundled, actual target exports unverified",
+  "scope": "Name coverage only; symbol versions, C++ object ABI, initialization and playback require runtime checks."
+}

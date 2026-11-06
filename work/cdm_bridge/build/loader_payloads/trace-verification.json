@@ -1,0 +1,18 @@
+{
+  "artifact": "C:\\Users\\wasak\\Documents\\Codex\\2026-09-26\\new-chat-2\\work\\cdm_bridge\\build\\loader_payloads\\b-trace.dex",
+  "sha256": "17fe84d6909f5efab138d6599ed57a9e204e3d8f16e4123ee52998ba29dc5121",
+  "bytes": 1063292,
+  "classes": 327,
+  "diagnostic_calls": 688,
+  "dex_size_sha1_adler32_passed": true,
+  "fZp_only_change_is_preserved_termination_wrapper": true,
+  "trace2_resources_still_original": {
+    "a-": "e295e92cee0ab9498c35714e39289004432c8e23372f9df190741d87b55c42fc",
+    "b-": "e24580806093583db749e8a88a65b37fbda2c0d1e0bb1ac63822de663975925f"
+  },
+  "packaged_in_apk": true,
+  "apk": "C:\\Users\\wasak\\Documents\\Codex\\2026-09-26\\new-chat-2\\outputs\\Netflix-9.85-EX5-Pixel5-trace3.apk",
+  "art_runtime_tested": false,
+  "vehicle_tested": false,
+  "playback_verified": false
+}

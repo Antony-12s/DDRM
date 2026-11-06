@@ -1,0 +1,62 @@
+[
+  {
+    "offset": 859,
+    "length": 13,
+    "mask": 0,
+    "decoded": "/proc/ioports"
+  },
+  {
+    "offset": 872,
+    "length": 5,
+    "mask": 31670,
+    "decoded": "0ff :"
+  },
+  {
+    "offset": 877,
+    "length": 15,
+    "mask": 0,
+    "decoded": "/proc/self/maps"
+  },
+  {
+    "offset": 892,
+    "length": 19,
+    "mask": 0,
+    "decoded": "gralloc.goldfish.so"
+  },
+  {
+    "offset": 911,
+    "length": 14,
+    "mask": 36595,
+    "decoded": "libGLES_bst.so"
+  },
+  {
+    "offset": 925,
+    "length": 21,
+    "mask": 37226,
+    "decoded": "/etc/media_codecs.xml"
+  },
+  {
+    "offset": 946,
+    "length": 10,
+    "mask": 0,
+    "decoded": "bluestacks"
+  },
+  {
+    "offset": 956,
+    "length": 11,
+    "mask": 0,
+    "decoded": "/etc/mounts"
+  },
+  {
+    "offset": 967,
+    "length": 6,
+    "mask": 0,
+    "decoded": "vboxsf"
+  },
+  {
+    "offset": 973,
+    "length": 28,
+    "mask": 60231,
+    "decoded": "/data/downloads/.dp/apps.xml"
+  }
+]

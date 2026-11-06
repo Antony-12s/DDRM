@@ -1,0 +1,19 @@
+{
+  "tested_at": "2026-10-01T17:04:16.423722+07:00",
+  "target": "emulator-5580 / drm_x86_64 / API 30",
+  "apk_sha256": "3d68230bc38da0148e6a56a5616bcafbc524793a084306759f2b3192c0b63fc6",
+  "vehicle_accessed": false,
+  "playback_verified": false,
+  "scope": "Actual APK diagnostic helpers tested through app_process on x86_64 ART; not Netflix startup or ARM64 DRM",
+  "checks": {
+    "LoaderDiagnosticsCheck": {
+      "exit_code": 0,
+      "output": "Loader diagnostics: pinned and unknown DEX, buffer positions, repeated inputs, unrelated constructors and both Android constructor signatures passed (constructors not executed)\nEmbeddedCDM: pinned loader diagnostics enabled\nEmbeddedCDM: pinned loader diagnostics enabled\n"
+    },
+    "LoaderResultDiagnosticsCheck": {
+      "exit_code": 0,
+      "output": "Result observer: E priority, CT, NONE, signed/wide codes, immutable list, null/short/non-numeric input passed\n"
+    }
+  },
+  "passed": true
+}

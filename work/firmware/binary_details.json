@@ -1,0 +1,165 @@
+{
+  "bin\\hw\\android.hardware.drm@1.3-service.widevine": {
+    "bits": 32,
+    "machine": 40,
+    "needed": [
+      "android.hardware.drm@1.0.so",
+      "android.hardware.drm@1.1.so",
+      "android.hardware.drm@1.2.so",
+      "android.hardware.drm@1.3.so",
+      "libbase.so",
+      "libhidlbase.so",
+      "liblog.so",
+      "libutils.so",
+      "libwvhidl.so",
+      "libbinder.so",
+      "libc++.so",
+      "libc.so",
+      "libm.so",
+      "libdl.so"
+    ],
+    "size": 8352,
+    "sha256": "dccbe87683243fec9e8ba75373fc61be380f5a1e6c47163cc573a52e5f2eb66b"
+  },
+  "lib\\liboemcrypto.so": {
+    "bits": 32,
+    "machine": 40,
+    "needed": [
+      "libutils.so",
+      "liblog.so",
+      "libQSEEComAPI.so",
+      "libhidlbase.so",
+      "libcpion.so",
+      "libminkdescriptor.so",
+      "libcutils.so",
+      "libtrustedapploader.so",
+      "libdisplayconfig.qti.so",
+      "libc++.so",
+      "libc.so",
+      "libm.so",
+      "libdl.so"
+    ],
+    "size": 127040,
+    "sha256": "8cb53a5686a9e43ca3d38d694042e702ae40bce49a383ab2097d8037a4d17967"
+  },
+  "lib\\libwvhidl.so": {
+    "bits": 32,
+    "machine": 40,
+    "needed": [
+      "android.hardware.drm@1.0.so",
+      "android.hardware.drm@1.1.so",
+      "android.hardware.drm@1.2.so",
+      "android.hardware.drm@1.3.so",
+      "android.hidl.memory@1.0.so",
+      "libbase.so",
+      "libcrypto.so",
+      "libhidlbase.so",
+      "libhidlmemory.so",
+      "liblog.so",
+      "libprotobuf-cpp-lite-3.9.1.so",
+      "libutils.so",
+      "libc++.so",
+      "libc.so",
+      "libm.so",
+      "libdl.so"
+    ],
+    "size": 2076636,
+    "sha256": "ad8d7af5acf9e226097987980f483ce685477143f0cf5c55922e40532a74adbd"
+  },
+  "lib\\mediadrm\\libwvdrmengine.so": {
+    "bits": 32,
+    "machine": 40,
+    "needed": [
+      "libbase.so",
+      "libcrypto.so",
+      "liblog.so",
+      "libprotobuf-cpp-lite-3.9.1.so",
+      "libstagefright_foundation.so",
+      "libutils.so",
+      "libc++.so",
+      "libc.so",
+      "libm.so",
+      "libdl.so"
+    ],
+    "size": 1972824,
+    "sha256": "ddd49812de876a89242dc12cbded8e5948a83ea0e2b810ce0ad0a25e21b6fcfe"
+  },
+  "lib64\\liboemcrypto.so": {
+    "bits": 64,
+    "machine": 183,
+    "needed": [
+      "libutils.so",
+      "liblog.so",
+      "libQSEEComAPI.so",
+      "libhidlbase.so",
+      "libcpion.so",
+      "libminkdescriptor.so",
+      "libcutils.so",
+      "libtrustedapploader.so",
+      "libdisplayconfig.qti.so",
+      "libc++.so",
+      "libc.so",
+      "libm.so",
+      "libdl.so"
+    ],
+    "size": 167608,
+    "sha256": "4f5e2f8cd6eccea0b4668e6321298a6be064f5f82331cf8eefc282867ff5e15a"
+  },
+  "lib64\\libwvhidl.so": {
+    "bits": 64,
+    "machine": 183,
+    "needed": [
+      "android.hardware.drm@1.0.so",
+      "android.hardware.drm@1.1.so",
+      "android.hidl.memory@1.0.so",
+      "libcutils.so",
+      "libhidlbase.so",
+      "libhidlmemory.so",
+      "libhidltransport.so",
+      "libhwbinder.so",
+      "liblog.so",
+      "libprotobuf-cpp-lite.so",
+      "libutils.so",
+      "libc++.so",
+      "libc.so",
+      "libm.so",
+      "libdl.so"
+    ],
+    "size": 3333664,
+    "sha256": "d4eda70c375b22b2e6c0f1c863317e849c53fe59187ef0f7d6359e65af1ef4ed"
+  },
+  "lib64\\mediadrm\\libwvdrmengine.so": {
+    "bits": 64,
+    "machine": 183,
+    "needed": [
+      "libcutils.so",
+      "liblog.so",
+      "libprotobuf-cpp-lite.so",
+      "libstagefright_foundation.so",
+      "libutils.so",
+      "libc++.so",
+      "libc.so",
+      "libm.so",
+      "libdl.so"
+    ],
+    "size": 3267136,
+    "sha256": "fc88508274ae1ad9c821dfef61325787a675acc14ae9cb856fb39878adf11e4e"
+  },
+  "Netflix.apk": {
+    "manifest": {
+      "versionCode": 50680,
+      "versionName": "8.114.0 build 19 50680",
+      "installLocation": 0,
+      "compileSdkVersion": 34,
+      "compileSdkVersionCodename": "14",
+      "allowAudioPlaybackCapture": 0,
+      "package": "com.netflix.mediaclient",
+      "platformBuildVersionCode": 34,
+      "platformBuildVersionName": 14
+    },
+    "uses-sdk": {
+      "minSdkVersion": 24,
+      "targetSdkVersion": 33
+    }
+  }
+}

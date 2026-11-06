@@ -1,0 +1,53 @@
+{
+  "apk": "C:\\Users\\wasak\\Documents\\Codex\\2026-09-26\\new-chat-2\\outputs\\Netflix-9.85-EX5-Pixel5-trace2.apk",
+  "size": 64930563,
+  "sha256": "54d0021de9288b2187eb1939dc717ebbf333344d49ab5ae209bf0e1bcd3a79fa",
+  "signature_verification": "Verifies\nVerified using v1 scheme (JAR signing): false\nVerified using v2 scheme (APK Signature Scheme v2): false\nVerified using v3 scheme (APK Signature Scheme v3): true\nVerified using v3.1 scheme (APK Signature Scheme v3.1): false\nVerified using v4 scheme (APK Signature Scheme v4): false\nVerified for SourceStamp: false\nNumber of signers: 1\nSigner #1 certificate DN: CN=Local Netflix CDM Experiment\nSigner #1 certificate SHA-256 digest: ba0205027826cddacfef779d64b3ac90aa0c5ec9463c165d5f7acdf8adb7f7d5\nSigner #1 certificate SHA-1 digest: 643722798ddfb5d3a90d8ab10e4fe512d439d0d1\nSigner #1 certificate MD5 digest: 43abd2093f1633ebead82b3743d96283\nSigner #1 key algorithm: RSA\nSigner #1 key size (bits): 2048\nSigner #1 public key SHA-256 digest: aa6bfd75f6e5d021ee0faa5868ad5e399f7df0be4796779ab72d7fde82db5659\nSigner #1 public key SHA-1 digest: 1c13f0ae127484587ad9af87f19f695fc5d04e3e\nSigner #1 public key MD5 digest: d78f46d1352d1035f4233d2fae1ae0d9\n",
+  "dex_files": [
+    "classes.dex",
+    "classes2.dex",
+    "classes3.dex",
+    "classes4.dex",
+    "classes5.dex",
+    "classes6.dex"
+  ],
+  "added_libraries": [
+    "libbase.so",
+    "libc++.so",
+    "libcgrouprc.so",
+    "libcutils.so",
+    "libnetflixcdm.so",
+    "libprocessgroup.so",
+    "libprotobuf-cpp-lite.so",
+    "libstagefright_foundation.so",
+    "libutils.so",
+    "libvndksupport.so",
+    "libwvdrmengine.so"
+  ],
+  "missing_bridge_symbols": [],
+  "playback_verified": false,
+  "device_install_verified": true,
+  "scope": "Structural verification only. App startup, native linker namespace, provisioning and Netflix license/playback require a real device.",
+  "limitations": [
+    "L3 software decoding only; rejects secure-decoder requirements",
+    "Legacy CDM offline-license inventory APIs are unavailable",
+    "Local signing certificate differs from Netflix original"
+  ],
+  "device_profile": {
+    "manufacturer": "Google",
+    "model": "Pixel 5",
+    "rewritten_identity_reads": 6,
+    "scope": "App device identity/enrollment only; system, codec hardware, DRM level and licenses are unchanged by the profile patch"
+  },
+  "diagnostics": {
+    "verification": "classes.dex: 425 diagnostic calls; original reflection calls retained\nclasses2.dex: 789 diagnostic calls; original reflection calls retained\nclasses3.dex: 433 diagnostic calls; original reflection calls retained\nclasses4.dex: 742 diagnostic calls; original reflection calls retained\nclasses5.dex: 482 diagnostic calls; original reflection calls retained\nAdapter linkage verified: 2933 calls, 44 method signatures\n",
+    "scope": "Resolves nested reflection targets, caps first-seen logging and records direct/reflected termination callers; original Method.invoke caller, opcode and registers retained",
+    "reflection_arguments_logged": false,
+    "limitation": "Native or dynamically loaded termination paths may remain outside this trace"
+  },
+  "stable_startup_verified": false,
+  "runtime_test": {
+    "evidence": "vehicle_test/launch-20260930-201750-pixel5-trace2.json",
+    "result": "VerifyError in ProcessDiagnostics.main; host-only check was inadvertently packaged"
+  }
+}

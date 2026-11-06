@@ -1,0 +1,4 @@
+LOAD_FAILED
+dlopen failed: library "/probe/lib/missing.so" not found
+linker: Warning: failed to find generated linker configuration from "/linkerconfig/ld.config.txt"
+WARNING: linker: Warning: failed to find generated linker configuration from "/linkerconfig/ld.config.txt"

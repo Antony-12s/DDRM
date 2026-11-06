@@ -1,0 +1,27 @@
+{
+  "scope": "Offline original APK loader inspection; no vehicle access or application execution",
+  "resource_sha256": "e295e92cee0ab9498c35714e39289004432c8e23372f9df190741d87b55c42fc",
+  "entries": [
+    {
+      "archive_name": "classes.dex",
+      "file": "C:\\Users\\wasak\\Documents\\Codex\\2026-09-26\\new-chat-2\\work\\cdm_bridge\\build\\loader_payloads\\a-0.dex",
+      "sha256": "76d014bbd5a076c6b04e1ae8a9d66081112fc00c7369b3169a2ac1741da3d884",
+      "size": 25332
+    },
+    {
+      "archive_name": "classes.dex",
+      "file": "C:\\Users\\wasak\\Documents\\Codex\\2026-09-26\\new-chat-2\\work\\cdm_bridge\\build\\loader_payloads\\b-0.dex",
+      "sha256": "d13ff493548c2b133391bb1609df1c1ba0a3ab0b027978040ad18a8b365cc0bd",
+      "size": 1059080
+    }
+  ],
+  "second_resource_sha256": "e24580806093583db749e8a88a65b37fbda2c0d1e0bb1ac63822de663975925f",
+  "checks": {
+    "zip_crc": true,
+    "dex_size": true,
+    "dex_sha1": true,
+    "dex_adler32": true
+  },
+  "vehicle_tested": false,
+  "playback_verified": false
+}

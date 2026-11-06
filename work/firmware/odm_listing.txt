@@ -1,0 +1,275 @@
+
+7-Zip 26.02 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-06-25
+
+Scanning the drive for archives:
+1 file, 1015808 bytes (992 KiB)
+
+Listing archive: C:\Users\wasak\Documents\Codex\2026-09-26\new-chat-2\work\firmware\partitions\odm.img
+
+--
+Path = C:\Users\wasak\Documents\Codex\2026-09-26\new-chat-2\work\firmware\partitions\odm.img
+Type = Ext
+WARNINGS:
+There are data after the end of archive
+Physical Size = 921600
+Tail Size = 94208
+Cluster Size = 4096
+Free Space = 4096
+Modified = 2009-01-01 07:00:00
+Created = 2009-01-01 07:00:00
+Last Check Time = 2009-01-01 07:00:00
+Host OS = Linux
+Revision = 1
+inode Size = 256
+Code Page = UTF-8
+Label = odm
+Last Mounted = /odm
+ID = a31f5336c6fd596397f87eebe2b6669e
+Characteristics = EXT_ATTR DIR_INDEX
+Incompatible Features = FILETYPE EXTENTS
+Readonly-compatible Features = SPARSE_SUPER LARGE_FILE HUGE_FILE GDT_CSUM DIR_NLINK EXTRA_ISIZE 0x4000
+Written KiB = 1
+
+----------
+Path = lost+found
+Folder = +
+Size = 
+Packed Size = 
+Mode = drwx------
+Modified = 2009-01-01 07:00:00.000000000
+Created = 2009-01-01 07:00:00.000000000
+Accessed = 2009-01-01 07:00:00.000000000
+iNode = 11
+Links = 2
+Symbolic Link = 
+Characteristics = EXTENTS
+User ID = 0
+Group ID = 0
+
+Path = etc
+Folder = +
+Size = 
+Packed Size = 
+Mode = drwxr-xr-x
+Modified = 2009-01-01 07:00:00.000000000
+Created = 2009-01-01 07:00:00.000000000
+Accessed = 2009-01-01 07:00:00.000000000
+iNode = 12
+Links = 4
+Symbolic Link = 
+Characteristics = EXTENTS
+User ID = 0
+Group ID = 0
+
+Path = etc\NOTICE.xml.gz
+Folder = -
+Size = 777
+Packed Size = 4096
+Mode = -rw-r--r--
+Modified = 2009-01-01 07:00:00.000000000
+Created = 2009-01-01 07:00:00.000000000
+Accessed = 2009-01-01 07:00:00.000000000
+iNode = 13
+Links = 1
+Symbolic Link = 
+Characteristics = EXTENTS
+User ID = 0
+Group ID = 0
+
+Path = etc\build.prop
+Folder = -
+Size = 2871
+Packed Size = 4096
+Mode = -rw-------
+Modified = 2009-01-01 07:00:00.000000000
+Created = 2009-01-01 07:00:00.000000000
+Accessed = 2009-01-01 07:00:00.000000000
+iNode = 14
+Links = 1
+Symbolic Link = 
+Characteristics = EXTENTS
+User ID = 0
+Group ID = 0
+
+Path = etc\fs_config_dirs
+Folder = -
+Size = 0
+Packed Size = 0
+Mode = -r--r--r--
+Modified = 2009-01-01 07:00:00.000000000
+Created = 2009-01-01 07:00:00.000000000
+Accessed = 2009-01-01 07:00:00.000000000
+iNode = 15
+Links = 1
+Symbolic Link = 
+Characteristics = EXTENTS
+User ID = 0
+Group ID = 0
+
+Path = etc\fs_config_files
+Folder = -
+Size = 0
+Packed Size = 0
+Mode = -r--r--r--
+Modified = 2009-01-01 07:00:00.000000000
+Created = 2009-01-01 07:00:00.000000000
+Accessed = 2009-01-01 07:00:00.000000000
+iNode = 16
+Links = 1
+Symbolic Link = 
+Characteristics = EXTENTS
+User ID = 0
+Group ID = 0
+
+Path = etc\group
+Folder = -
+Size = 0
+Packed Size = 0
+Mode = -rw-r--r--
+Modified = 2009-01-01 07:00:00.000000000
+Created = 2009-01-01 07:00:00.000000000
+Accessed = 2009-01-01 07:00:00.000000000
+iNode = 17
+Links = 1
+Symbolic Link = 
+Characteristics = EXTENTS
+User ID = 0
+Group ID = 0
+
+Path = etc\media_profiles_V1_0.xml
+Folder = -
+Size = 30810
+Packed Size = 32768
+Mode = -rw-r--r--
+Modified = 2009-01-01 07:00:00.000000000
+Created = 2009-01-01 07:00:00.000000000
+Accessed = 2009-01-01 07:00:00.000000000
+iNode = 18
+Links = 1
+Symbolic Link = 
+Characteristics = EXTENTS
+User ID = 0
+Group ID = 0
+
+Path = etc\passwd
+Folder = -
+Size = 0
+Packed Size = 0
+Mode = -rw-r--r--
+Modified = 2009-01-01 07:00:00.000000000
+Created = 2009-01-01 07:00:00.000000000
+Accessed = 2009-01-01 07:00:00.000000000
+iNode = 19
+Links = 1
+Symbolic Link = 
+Characteristics = EXTENTS
+User ID = 0
+Group ID = 0
+
+Path = etc\selinux
+Folder = +
+Size = 
+Packed Size = 
+Mode = drwxr-xr-x
+Modified = 2009-01-01 07:00:00.000000000
+Created = 2009-01-01 07:00:00.000000000
+Accessed = 2009-01-01 07:00:00.000000000
+iNode = 20
+Links = 2
+Symbolic Link = 
+Characteristics = EXTENTS
+User ID = 0
+Group ID = 0
+
+Path = etc\vintf
+Folder = +
+Size = 
+Packed Size = 
+Mode = drwxr-xr-x
+Modified = 2009-01-01 07:00:00.000000000
+Created = 2009-01-01 07:00:00.000000000
+Accessed = 2009-01-01 07:00:00.000000000
+iNode = 25
+Links = 2
+Symbolic Link = 
+Characteristics = EXTENTS
+User ID = 0
+Group ID = 0
+
+Path = etc\selinux\precompiled_sepolicy
+Folder = -
+Size = 799261
+Packed Size = 802816
+Mode = -rw-r--r--
+Modified = 2009-01-01 07:00:00.000000000
+Created = 2009-01-01 07:00:00.000000000
+Accessed = 2009-01-01 07:00:00.000000000
+iNode = 21
+Links = 1
+Symbolic Link = 
+Characteristics = EXTENTS
+User ID = 0
+Group ID = 0
+
+Path = etc\selinux\precompiled_sepolicy.plat_sepolicy_and_mapping.sha256
+Folder = -
+Size = 65
+Packed Size = 4096
+Mode = -rw-r--r--
+Modified = 2009-01-01 07:00:00.000000000
+Created = 2009-01-01 07:00:00.000000000
+Accessed = 2009-01-01 07:00:00.000000000
+iNode = 22
+Links = 1
+Symbolic Link = 
+Characteristics = EXTENTS
+User ID = 0
+Group ID = 0
+
+Path = etc\selinux\precompiled_sepolicy.product_sepolicy_and_mapping.sha256
+Folder = -
+Size = 65
+Packed Size = 4096
+Mode = -rw-r--r--
+Modified = 2009-01-01 07:00:00.000000000
+Created = 2009-01-01 07:00:00.000000000
+Accessed = 2009-01-01 07:00:00.000000000
+iNode = 23
+Links = 1
+Symbolic Link = 
+Characteristics = EXTENTS
+User ID = 0
+Group ID = 0
+
+Path = etc\selinux\precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256
+Folder = -
+Size = 65
+Packed Size = 4096
+Mode = -rw-r--r--
+Modified = 2009-01-01 07:00:00.000000000
+Created = 2009-01-01 07:00:00.000000000
+Accessed = 2009-01-01 07:00:00.000000000
+iNode = 24
+Links = 1
+Symbolic Link = 
+Characteristics = EXTENTS
+User ID = 0
+Group ID = 0
+
+Path = etc\vintf\manifest.xml
+Folder = -
+Size = 3409
+Packed Size = 4096
+Mode = -rw-r--r--
+Modified = 2009-01-01 07:00:00.000000000
+Created = 2009-01-01 07:00:00.000000000
+Accessed = 2009-01-01 07:00:00.000000000
+iNode = 26
+Links = 1
+Symbolic Link = 
+Characteristics = EXTENTS
+User ID = 0
+Group ID = 0
+
+
+Warnings: 1

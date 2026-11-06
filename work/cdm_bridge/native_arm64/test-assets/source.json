@@ -1,0 +1,6 @@
+{
+  "manifest": "https://storage.googleapis.com/shaka-demo-assets/angel-one-widevine/dash.mpd",
+  "license": "https://proxy.uat.widevine.com/proxy",
+  "source": "https://github.com/shaka-project/shaka-player/blob/main/demo/common/assets.js",
+  "pssh_sha256": "88301d1cdaa227166c067bdb384f29e9756d19e61a361f5e3c2bbc31bebea16a"
+}

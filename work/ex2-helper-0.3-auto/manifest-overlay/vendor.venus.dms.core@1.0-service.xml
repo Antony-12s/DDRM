@@ -1,0 +1,11 @@
+<manifest version="1.0" type="device">
+    <hal format="hidl">
+        <name>vendor.venus.dms.core</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+           <name>IDmsCore</name>
+           <instance>default</instance>
+        </interface>
+    </hal>
+</manifest>

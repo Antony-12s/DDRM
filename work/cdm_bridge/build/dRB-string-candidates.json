@@ -1,0 +1,284 @@
+{
+  "scope": "String-pool candidates only; length boundaries and call sites not inferred",
+  "known_calls": [
+    "android.graphics.ImageFormat",
+    "getBitsPerPixel"
+  ],
+  "candidates": [
+    {
+      "offset_arg": -1,
+      "first_arg": 64,
+      "candidate": "android.content.pm.ApplicationInfokqn_a"
+    },
+    {
+      "offset_arg": 40,
+      "first_arg": 73,
+      "candidate": "java.io.Fileb"
+    },
+    {
+      "offset_arg": 46,
+      "first_arg": 78,
+      "candidate": "o.Fileb"
+    },
+    {
+      "offset_arg": 70,
+      "first_arg": 70,
+      "candidate": "getName"
+    },
+    {
+      "offset_arg": 87,
+      "first_arg": 70,
+      "candidate": "getAbsolutePath_t_"
+    },
+    {
+      "offset_arg": 101,
+      "first_arg": 73,
+      "candidate": "java.net.URLYO"
+    },
+    {
+      "offset_arg": 112,
+      "first_arg": 64,
+      "candidate": "android.graphics.ImageFormatr"
+    },
+    {
+      "offset_arg": 139,
+      "first_arg": 70,
+      "candidate": "getBitsPerPixel"
+    },
+    {
+      "offset_arg": 179,
+      "first_arg": 64,
+      "candidate": "android.app.ActivityThreadvssfouBqqmjdbujpo"
+    },
+    {
+      "offset_arg": 221,
+      "first_arg": 64,
+      "candidate": "android.app.AppGlobalsq"
+    },
+    {
+      "offset_arg": 242,
+      "first_arg": 70,
+      "candidate": "getInitialApplicationl"
+    },
+    {
+      "offset_arg": 262,
+      "first_arg": 70,
+      "candidate": "getFilesDirp"
+    },
+    {
+      "offset_arg": 272,
+      "first_arg": 70,
+      "candidate": "getCodeCacheDirp"
+    },
+    {
+      "offset_arg": 286,
+      "first_arg": 70,
+      "candidate": "getCacheDir"
+    },
+    {
+      "offset_arg": 306,
+      "first_arg": 73,
+      "candidate": "java.io.tmpdiri"
+    },
+    {
+      "offset_arg": 312,
+      "first_arg": 78,
+      "candidate": "o.tmpdiri"
+    },
+    {
+      "offset_arg": 319,
+      "first_arg": 73,
+      "candidate": "java.lang.SystemkzVxuvkxz"
+    },
+    {
+      "offset_arg": 334,
+      "first_arg": 70,
+      "candidate": "getProperty"
+    },
+    {
+      "offset_arg": 353,
+      "first_arg": 64,
+      "candidate": "android.os.Build$VERSION"
+    },
+    {
+      "offset_arg": 393,
+      "first_arg": 73,
+      "candidate": "java.io.IOException"
+    },
+    {
+      "offset_arg": 399,
+      "first_arg": 78,
+      "candidate": "o.IOException"
+    },
+    {
+      "offset_arg": 427,
+      "first_arg": 73,
+      "candidate": "java.io.FileOutputStreamvy"
+    },
+    {
+      "offset_arg": 433,
+      "first_arg": 78,
+      "candidate": "o.FileOutputStreamvy"
+    },
+    {
+      "offset_arg": 460,
+      "first_arg": 70,
+      "candidate": "getResourcecr"
+    },
+    {
+      "offset_arg": 470,
+      "first_arg": 70,
+      "candidate": "getApplicationInfom"
+    },
+    {
+      "offset_arg": 487,
+      "first_arg": 70,
+      "candidate": "getPath_t_"
+    },
+    {
+      "offset_arg": 493,
+      "first_arg": 73,
+      "candidate": "java.io.BufferedInputStreamdyd1lr1LqsxwVwuhdpg"
+    },
+    {
+      "offset_arg": 499,
+      "first_arg": 78,
+      "candidate": "o.BufferedInputStreamdyd1lr1LqsxwVwuhdpg"
+    },
+    {
+      "offset_arg": 519,
+      "first_arg": 73,
+      "candidate": "java.io.InputStreamdyd1lr1GdwdLqsxwVwuhdpc_bDsjjwn"
+    },
+    {
+      "offset_arg": 525,
+      "first_arg": 78,
+      "candidate": "o.InputStreamdyd1lr1GdwdLqsxwVwuhdpc_bDsjjwn"
+    },
+    {
+      "offset_arg": 537,
+      "first_arg": 73,
+      "candidate": "java.io.DataInputStream"
+    },
+    {
+      "offset_arg": 543,
+      "first_arg": 78,
+      "candidate": "o.DataInputStream"
+    },
+    {
+      "offset_arg": 567,
+      "first_arg": 73,
+      "candidate": "java.io.ByteArrayInputStream"
+    },
+    {
+      "offset_arg": 573,
+      "first_arg": 78,
+      "candidate": "o.ByteArrayInputStream"
+    },
+    {
+      "offset_arg": 594,
+      "first_arg": 78,
+      "candidate": "o.dRj"
+    },
+    {
+      "offset_arg": 598,
+      "first_arg": 78,
+      "candidate": "o.dRzrpwjfi"
+    },
+    {
+      "offset_arg": 626,
+      "first_arg": 70,
+      "candidate": "getFD;P;"
+    },
+    {
+      "offset_arg": 630,
+      "first_arg": 73,
+      "candidate": "java.io.FileDescriptorxmb_jtgi"
+    },
+    {
+      "offset_arg": 636,
+      "first_arg": 78,
+      "candidate": "o.FileDescriptorxmb_jtgi"
+    },
+    {
+      "offset_arg": 654,
+      "first_arg": 67,
+      "candidate": "dalvik.system.DexFilehZ"
+    },
+    {
+      "offset_arg": 674,
+      "first_arg": 75,
+      "candidate": "loadDexy"
+    },
+    {
+      "offset_arg": 685,
+      "first_arg": 70,
+      "candidate": "getClassLoaderi"
+    },
+    {
+      "offset_arg": 698,
+      "first_arg": 73,
+      "candidate": "java.util.zip.ZipInputStreamkzTk"
+    },
+    {
+      "offset_arg": 725,
+      "first_arg": 70,
+      "candidate": "getNextEntryp"
+    },
+    {
+      "offset_arg": 736,
+      "first_arg": 73,
+      "candidate": "java.util.zip.ZipEntryw"
+    },
+    {
+      "offset_arg": 757,
+      "first_arg": 70,
+      "candidate": "getSize"
+    },
+    {
+      "offset_arg": 763,
+      "first_arg": 73,
+      "candidate": "java.nio.ByteBuffer"
+    },
+    {
+      "offset_arg": 770,
+      "first_arg": 78,
+      "candidate": "o.ByteBuffer"
+    },
+    {
+      "offset_arg": 796,
+      "first_arg": 73,
+      "candidate": "java.io.Closeablebmwjl/tztufn/JoNfnpszEfyDmbttMpbefsj"
+    },
+    {
+      "offset_arg": 802,
+      "first_arg": 78,
+      "candidate": "o.Closeablebmwjl/tztufn/JoNfnpszEfyDmbttMpbefsj"
+    },
+    {
+      "offset_arg": 812,
+      "first_arg": 67,
+      "candidate": "dalvik.system.InMemoryDexClassLoaderi"
+    },
+    {
+      "offset_arg": 847,
+      "first_arg": 73,
+      "candidate": "java.lang.ClassLoaderqukvkqpmx"
+    },
+    {
+      "offset_arg": 874,
+      "first_arg": 67,
+      "candidate": "dalvik.system.BaseDexClassLoadercvjNkuvi"
+    },
+    {
+      "offset_arg": 959,
+      "first_arg": 70,
+      "candidate": "getComponentTypePX"
+    },
+    {
+      "offset_arg": 978,
+      "first_arg": 75,
+      "candidate": "loadClass3hVF"
+    }
+  ]
+}

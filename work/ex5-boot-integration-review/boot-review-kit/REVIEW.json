@@ -1,0 +1,60 @@
+{
+  "purpose": "Review a boot-time registration candidate, avoiding mid-session shared-manager restart",
+  "new_regular_files": {
+    "vendor/etc/ddrm-widevine/boot-hal.sh": "0dbd9d23fc8bef143cbdf2a3aea6ea306a779f4821e9c18863da6393a48914af",
+    "vendor/etc/init/vendor.ddrm-widevine.rc": "df11511bdc6178c4d1cbe0243bc938272d30b1f2253fa983169309f6c4b7b8f1",
+    "vendor/lib/ddrm-widevine/android.hardware.drm@1.1-service.widevine": "2078953dae6d10f66487210d15adcdc776feaeccce391f2e5bd017934d12ba2e",
+    "vendor/lib/ddrm-widevine/libwvhidl.so": "96e59973e58f73642de7382bc97d98a48ff30831a18c2197bd803e2a3b21d748",
+    "vendor/lib/ddrm-widevine/libprotobuf-cpp-lite.so": "6d9d6cc8e68a734c8b844ee2e224d01f41629a6cd5a357e93c0d5e40dd393826",
+    "vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.1-service.widevine-ex5.xml": "c92cbdac95bbddb0160d00b00415344fca987ac8f1a51e6bfb9cb5c6be08d199",
+    "vendor/etc/ddrm-widevine/runtime.SHA256SUMS": "7f658bdec68581fdf2e52b3be5bb1010c5c1bdd41f8402b2baf24af3ff4e89a3"
+  },
+  "new_symlink": {
+    "vendor/lib/ddrm-widevine/libhwbinder.so": "/system/lib/libhidlbase.so"
+  },
+  "unchanged_oem_fragments": {
+    "android.hardware.boot@1.1.xml": "d42cd4d5e3448ebe865ca20824031d411c7ea9a0600949454959894444c74a90",
+    "android.hardware.cas@1.2-service.xml": "9357fb5a7b17fe81638ec82f79d06007bb35c19016e676104fa55449b5f0f0d2",
+    "android.hardware.gatekeeper@1.0-service.trustonic.xml": "4326b6362ef46b4cf87aea7d70c1e65d4c1cfd4f6aa94d1759a6fd424464768c",
+    "android.hardware.health@2.1.xml": "d79a8058bf0dd9d4cf7bf65f6ef2f47c3fd9452e641ebc746465d619aabb509c",
+    "android.hardware.keymaster@4.1-service.trustonic.xml": "d52704e45c0ee1a0cd007fb822cb4ad1c3d902016209d7efb663cb7563cbb636",
+    "android.hardware.neuralnetworks@1.3-service-zhouyi.xml": "781fd3d93d7ededefaa5e7f0f95a211e2f61156ffae218524158a23e70125029",
+    "android.hardware.thermal@2.0-service.siengine.xml": "e232ddad5a10b5524e16356d8f786154b7e6fbbbd85b603cf8763f2d6d288a44",
+    "android.hardware.usb@1.0-service.xml": "b88632abdb99848c9dd12d9cdb714c705e5470db816660af627627c8ad6f029f",
+    "android.hardware.wifi.hostapd.xml": "d42266c7638aacf0918164dff0ed50df0a8d50d3085a6d03dc2127718fc86f17",
+    "android.hardware.wifi@1.0-service.xml": "5b785b5e6f63baab071ca757ec3e5bf0ee7a877186c17e2b36ce5bc63112756e",
+    "audiocontrol2_manifest.xml": "2c3a09c26b86ce36f95c3d6e7f578be7122010b6380a249498de3f44b85d5b9d",
+    "lights_siengine.xml": "570ac710477a2e70c8c983e4eea18ddd398907af0502ac95557f4293e9f85cc9",
+    "manifest.xml": "e39163b460c1cc9eb4a245cf1083d62ecc777d8ae58daaff51ddaaea5c211a7e",
+    "manifest_android.hardware.automotive.evs@1.1-service-hw.xml": "bda1ab46367a6c5a6e4f71bc87e1efc65fad734a65889202861229721edd095f",
+    "manifest_android.hardware.drm@1.3-service.clearkey.xml": "4b9a9214df27df7f546dcd7b27efac3803f8d172548671c8d94903ef1d804aef",
+    "manifest_android.hardware.health.storage@1.0.xml": "ac465f2fcb903d8a2ce74afa81b7abcd660810150c1f018f3c9e7563a317fc4e",
+    "power.perfmgr.xml": "faef8be2fdef7c56908853ee8256e5052d8e2f617351f0c306a5bfc365ab5892",
+    "vendor.ecarx.oem.gnss@2.1-service.xml": "7cf347b89d65a1d38affa5b78e9efceb1633bae56e3bc1e5be5d7f3b8e33b743",
+    "vendor.ecarx.oem.tcam@1.0-service.xml": "a60ee9a5469bd1b714062b740b3317d3dff8a455d61511e2337ac6dba17e3d8e",
+    "vendor.ecarx.oem.vehicle@2.0-service.xml": "6918ffa476317cf0377c1387dce7d02c9f9081a83d746f898c9006b4adec4324",
+    "vendor.ecarx.venus.displaypower@1.0-service.xml": "dddd7945f1e600b9e89a806ae4b005e4f342060a7426e1435c7b0b46914e6462",
+    "vendor.ecarx.xma.audiocontrol@1.0-service.xml": "ea62c27a8030fab1d487c7217514a8e040033ff12a9e0234a514aa09d4cf96b9",
+    "vendor.venus.dms.core@1.0-service.xml": "838b8f010a1b3a19f993018279c41b9c9ebb9a50c99a5a251bf55a4ddcbbc54a",
+    "vendor.venus.dms.hal@1.0-service.xml": "5806a4383a22b6281fe70dbe1d3a33304d96b948297c7384e427e29ae6063168"
+  },
+  "init_service": "vendor.ddrm-widevine",
+  "class": "hal",
+  "automatic_restart": false,
+  "hal_uid": "root",
+  "selinux_change": false,
+  "requires_separate_vendor_init_write_approval": true,
+  "requires_separately_approved_parked_normal_boot": true,
+  "vehicle_install_performed": false,
+  "boot_hal_test_performed": false,
+  "netflix_picture_sound_cluster_verified": false,
+  "shared_manager_restart": false,
+  "shell_syntax_passed": true,
+  "platform_library_hashes": {
+    "/system/lib/libhidlbase.so": "213af664ab8ca5ee24d6a9aaf788d1a7e3fe6fb5cc100d23dccb8be50a8e08bc",
+    "/system/lib64/libvintf.so": "e9502c57ebcef98a25c7ffee36fab9de982639657bf14f75fa746c6940fc89fe"
+  },
+  "symlink_created_by_maintenance_script": true,
+  "rollback_requires_changed_boot_id_and_absent_init_service": true,
+  "rollback_record_location": "Original private staging directory/disabled.boot_id"
+}

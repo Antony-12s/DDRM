@@ -1,0 +1,28 @@
+{
+  "scope": "Host file-tree safety fixtures only; no ADB or Android boot/HAL execution",
+  "passed": [
+    "default_review_does_not_write",
+    "install_requires_separate_scope",
+    "wrong_vehicle_rejected_before_write",
+    "failed_payload_copy_rolls_back_only_owned_files",
+    "complete_install_restores_readonly_without_start",
+    "boot_rejects_shared_original_namespace",
+    "boot_private_bind_precedes_native_exec",
+    "boot_rejects_remaining_shared_mounts",
+    "disable_keeps_running_hal_payloads",
+    "purge_refuses_live_hal",
+    "purge_requires_disable_boot_receipt",
+    "purge_rejects_corrupt_multiline_boot_receipt",
+    "purge_refuses_same_boot_even_after_hal_death",
+    "purge_refuses_remaining_init_service",
+    "purge_removes_only_owned_inactive_files"
+  ],
+  "count": 15,
+  "android_boot_verified": false,
+  "netflix_playback_verified": false,
+  "production_sha256": {
+    "maintenance.sh": "5663117342778d076badb387a09b796e15e61dc882f7ae28feeeddbb1d3adea6",
+    "boot-hal.sh": "0dbd9d23fc8bef143cbdf2a3aea6ea306a779f4821e9c18863da6393a48914af",
+    "vendor.ddrm-widevine.rc": "df11511bdc6178c4d1cbe0243bc938272d30b1f2253fa983169309f6c4b7b8f1"
+  }
+}

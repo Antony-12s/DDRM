@@ -1,0 +1,12 @@
+--------- beginning of main
+--------- beginning of firmware
+--------- beginning of system
+09-30 20:15:20.484  1277  2253 W ActivityManager: Receiver with filter android.content.IntentFilter@3507a36 already registered for pid 5396, callerPackage is com.ecarx.xiaokagui
+09-30 20:15:23.492  1277  1393 W ActivityManager: Receiver with filter android.content.IntentFilter@f909a0e already registered for pid 5396, callerPackage is com.ecarx.xiaokagui
+09-30 20:15:26.498  1277  4375 W ActivityManager: Receiver with filter android.content.IntentFilter@bc0491a already registered for pid 5396, callerPackage is com.ecarx.xiaokagui
+09-30 20:15:29.504  1277  1393 W ActivityManager: Receiver with filter android.content.IntentFilter@9560cd4 already registered for pid 5396, callerPackage is com.ecarx.xiaokagui
+09-30 20:15:32.517  1277  1393 W ActivityManager: Receiver with filter android.content.IntentFilter@81b4579 already registered for pid 5396, callerPackage is com.ecarx.xiaokagui
+09-30 20:15:34.143  1277  5303 W ActivityManager: Unable to start service Intent { cmp=com.baidu.che.codriver/com.baidu.bridge.server.AIDLService } U=11: not found
+09-30 20:15:34.144  1277  1393 W ActivityManager: Unable to start service Intent { cmp=com.baidu.che.codriver/com.baidu.bridge.server.AIDLService } U=11: not found
+09-30 20:15:35.524  1277  5303 W ActivityManager: Receiver with filter android.content.IntentFilter@a9b2ab1 already registered for pid 5396, callerPackage is com.ecarx.xiaokagui
+09-30 20:15:38.533  1277  4375 W ActivityManager: Receiver with filter android.content.IntentFilter@4319b70 already registered for pid 5396, callerPackage is com.ecarx.xiaokagui

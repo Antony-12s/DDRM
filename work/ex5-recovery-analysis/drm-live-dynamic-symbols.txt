@@ -1,0 +1,508 @@
+                 U AIBinder_Class_define@LIBBINDER_NDK
+                 w AIBinder_Class_setHandleShellCommand@LIBBINDER_NDK30
+                 U AIBinder_Class_setOnDump@LIBBINDER_NDK
+                 U AIBinder_DeathRecipient_delete@LIBBINDER_NDK
+                 U AIBinder_DeathRecipient_new@LIBBINDER_NDK
+                 U AIBinder_Weak_delete@LIBBINDER_NDK
+                 U AIBinder_Weak_new@LIBBINDER_NDK
+                 U AIBinder_Weak_promote@LIBBINDER_NDK
+                 U AIBinder_associateClass@LIBBINDER_NDK
+                 U AIBinder_decStrong@LIBBINDER_NDK
+                 U AIBinder_dump@LIBBINDER_NDK
+                 U AIBinder_getCallingPid@LIBBINDER_NDK
+                 U AIBinder_getCallingUid@LIBBINDER_NDK
+                 U AIBinder_getUserData@LIBBINDER_NDK
+                 U AIBinder_incStrong@LIBBINDER_NDK
+                 U AIBinder_isRemote@LIBBINDER_NDK
+                 U AIBinder_linkToDeath@LIBBINDER_NDK
+                 w AIBinder_markSystemStability@LIBBINDER_NDK30
+                 U AIBinder_new@LIBBINDER_NDK
+                 U AIBinder_prepareTransaction@LIBBINDER_NDK
+                 U AIBinder_transact@LIBBINDER_NDK
+                 U AIBinder_unlinkToDeath@LIBBINDER_NDK
+                 U AParcel_delete@LIBBINDER_NDK
+                 U AParcel_getDataPosition@LIBBINDER_NDK
+                 U AParcel_readBool@LIBBINDER_NDK
+                 U AParcel_readByteArray@LIBBINDER_NDK
+                 U AParcel_readInt32@LIBBINDER_NDK
+                 U AParcel_readInt64@LIBBINDER_NDK
+                 U AParcel_readParcelableArray@LIBBINDER_NDK
+                 U AParcel_readStatusHeader@LIBBINDER_NDK
+                 U AParcel_readString@LIBBINDER_NDK
+                 U AParcel_readStrongBinder@LIBBINDER_NDK
+                 U AParcel_setDataPosition@LIBBINDER_NDK
+                 U AParcel_writeBool@LIBBINDER_NDK
+                 U AParcel_writeByteArray@LIBBINDER_NDK
+                 U AParcel_writeInt32@LIBBINDER_NDK
+                 U AParcel_writeInt64@LIBBINDER_NDK
+                 U AParcel_writeParcelableArray@LIBBINDER_NDK
+                 U AParcel_writeStatusHeader@LIBBINDER_NDK
+                 U AParcel_writeString@LIBBINDER_NDK
+                 U AParcel_writeStrongBinder@LIBBINDER_NDK
+                 U AServiceManager_getService@LIBBINDER_NDK
+                 U AStatus_delete@LIBBINDER_NDK
+                 U AStatus_fromStatus@LIBBINDER_NDK
+                 U AStatus_isOk@LIBBINDER_NDK
+                 U AStatus_newOk@LIBBINDER_NDK
+000000000001b7c8 W ndk::BnCInterface<aidl::android::media::IResourceManagerClient>::asBinder()
+00000000000273e4 W ndk::BnCInterface<aidl::android::media::IResourceManagerService>::asBinder()
+0000000000024cb8 W ndk::BpCInterface<aidl::android::media::IResourceManagerClient>::asBinder()
+0000000000027374 W ndk::BpCInterface<aidl::android::media::IResourceManagerService>::asBinder()
+00000000000279c4 W int ndk::AParcel_readStdVectorParcelableElement<aidl::android::media::MediaResourceParcel>(AParcel const*, void*, unsigned long)
+0000000000027654 W int ndk::AParcel_readStdVectorParcelableElement<aidl::android::media::MediaResourcePolicyParcel>(AParcel const*, void*, unsigned long)
+0000000000027e48 W int ndk::AParcel_writeStdVectorParcelableElement<aidl::android::media::MediaResourceParcel>(AParcel*, void const*, unsigned long)
+0000000000027dd0 W int ndk::AParcel_writeStdVectorParcelableElement<aidl::android::media::MediaResourcePolicyParcel>(AParcel*, void const*, unsigned long)
+000000000002d538 D aidl::android::media::MediaResourceParcel::descriptor
+0000000000028004 T aidl::android::media::MediaResourceParcel::readFromParcel(AParcel const*)
+000000000002d518 D aidl::android::media::IResourceManagerClient::descriptor
+00000000000247d8 T aidl::android::media::IResourceManagerClient::fromBinder(ndk::SpAIBinder const&)
+000000000002d590 B aidl::android::media::IResourceManagerClient::default_impl
+0000000000024968 T aidl::android::media::IResourceManagerClient::writeToParcel(AParcel*, std::__1::shared_ptr<aidl::android::media::IResourceManagerClient> const&)
+00000000000244c8 T aidl::android::media::IResourceManagerClient::getDefaultImpl()
+0000000000024a38 T aidl::android::media::IResourceManagerClient::readFromParcel(AParcel const*, std::__1::shared_ptr<aidl::android::media::IResourceManagerClient>*)
+0000000000024bb4 T aidl::android::media::IResourceManagerClient::setDefaultImpl(std::__1::shared_ptr<aidl::android::media::IResourceManagerClient>)
+00000000000247bc T aidl::android::media::IResourceManagerClient::IResourceManagerClient()
+00000000000247d4 T aidl::android::media::IResourceManagerClient::~IResourceManagerClient()
+0000000000024de4 T aidl::android::media::IResourceManagerClient::~IResourceManagerClient()
+0000000000024de4 T aidl::android::media::IResourceManagerClient::~IResourceManagerClient()
+0000000000024774 T aidl::android::media::BnResourceManagerClient::createBinder()
+000000000002469c T aidl::android::media::BnResourceManagerClient::BnResourceManagerClient()
+0000000000024770 T aidl::android::media::BnResourceManagerClient::~BnResourceManagerClient()
+00000000000246c0 T aidl::android::media::BnResourceManagerClient::~BnResourceManagerClient()
+00000000000246c0 T aidl::android::media::BnResourceManagerClient::~BnResourceManagerClient()
+0000000000024308 T aidl::android::media::BpResourceManagerClient::reclaimResource(bool*)
+00000000000244d4 T aidl::android::media::BpResourceManagerClient::getName(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*)
+0000000000024248 T aidl::android::media::BpResourceManagerClient::BpResourceManagerClient(ndk::SpAIBinder const&)
+0000000000024248 T aidl::android::media::BpResourceManagerClient::BpResourceManagerClient(ndk::SpAIBinder const&)
+00000000000242e4 T aidl::android::media::BpResourceManagerClient::~BpResourceManagerClient()
+00000000000242e0 T aidl::android::media::BpResourceManagerClient::~BpResourceManagerClient()
+00000000000242e0 T aidl::android::media::BpResourceManagerClient::~BpResourceManagerClient()
+000000000002d520 D aidl::android::media::IResourceManagerService::descriptor
+0000000000026d5c T aidl::android::media::IResourceManagerService::fromBinder(ndk::SpAIBinder const&)
+000000000002d5a8 B aidl::android::media::IResourceManagerService::default_impl
+0000000000026eec T aidl::android::media::IResourceManagerService::writeToParcel(AParcel*, std::__1::shared_ptr<aidl::android::media::IResourceManagerService> const&)
+0000000000025df8 T aidl::android::media::IResourceManagerService::getDefaultImpl()
+0000000000026fbc T aidl::android::media::IResourceManagerService::readFromParcel(AParcel const*, std::__1::shared_ptr<aidl::android::media::IResourceManagerService>*)
+0000000000027138 T aidl::android::media::IResourceManagerService::setDefaultImpl(std::__1::shared_ptr<aidl::android::media::IResourceManagerService>)
+000000000002d528 D aidl::android::media::IResourceManagerService::kPolicySupportsMultipleSecureCodecs
+000000000002d530 D aidl::android::media::IResourceManagerService::kPolicySupportsSecureWithNonSecureCodec
+0000000000026d40 T aidl::android::media::IResourceManagerService::IResourceManagerService()
+0000000000026d58 T aidl::android::media::IResourceManagerService::~IResourceManagerService()
+0000000000027518 T aidl::android::media::IResourceManagerService::~IResourceManagerService()
+0000000000027518 T aidl::android::media::IResourceManagerService::~IResourceManagerService()
+0000000000026cf8 T aidl::android::media::BnResourceManagerService::createBinder()
+0000000000026c20 T aidl::android::media::BnResourceManagerService::BnResourceManagerService()
+0000000000026cf4 T aidl::android::media::BnResourceManagerService::~BnResourceManagerService()
+0000000000026c44 T aidl::android::media::BnResourceManagerService::~BnResourceManagerService()
+0000000000026c44 T aidl::android::media::BnResourceManagerService::~BnResourceManagerService()
+0000000000025e04 T aidl::android::media::BpResourceManagerService::addResource(int, int, long, std::__1::shared_ptr<aidl::android::media::IResourceManagerClient> const&, std::__1::vector<aidl::android::media::MediaResourceParcel, std::__1::allocator<aidl::android::media::MediaResourceParcel>> const&)
+0000000000026680 T aidl::android::media::BpResourceManagerService::overridePid(int, int)
+0000000000026274 T aidl::android::media::BpResourceManagerService::removeClient(int, long)
+000000000002605c T aidl::android::media::BpResourceManagerService::removeResource(int, long, std::__1::vector<aidl::android::media::MediaResourceParcel, std::__1::allocator<aidl::android::media::MediaResourceParcel>> const&)
+0000000000026460 T aidl::android::media::BpResourceManagerService::reclaimResource(int, std::__1::vector<aidl::android::media::MediaResourceParcel, std::__1::allocator<aidl::android::media::MediaResourceParcel>> const&, bool*)
+000000000002686c T aidl::android::media::BpResourceManagerService::markClientForPendingRemoval(int, long)
+0000000000026a58 T aidl::android::media::BpResourceManagerService::reclaimResourcesFromClientsPendingRemoval(int)
+0000000000025c10 T aidl::android::media::BpResourceManagerService::config(std::__1::vector<aidl::android::media::MediaResourcePolicyParcel, std::__1::allocator<aidl::android::media::MediaResourcePolicyParcel>> const&)
+0000000000025b50 T aidl::android::media::BpResourceManagerService::BpResourceManagerService(ndk::SpAIBinder const&)
+0000000000025b50 T aidl::android::media::BpResourceManagerService::BpResourceManagerService(ndk::SpAIBinder const&)
+0000000000025bec T aidl::android::media::BpResourceManagerService::~BpResourceManagerService()
+0000000000025be8 T aidl::android::media::BpResourceManagerService::~BpResourceManagerService()
+0000000000025be8 T aidl::android::media::BpResourceManagerService::~BpResourceManagerService()
+000000000002d540 D aidl::android::media::MediaResourcePolicyParcel::descriptor
+00000000000283a4 T aidl::android::media::MediaResourcePolicyParcel::readFromParcel(AParcel const*)
+0000000000024c40 T aidl::android::media::IResourceManagerClientDefault::reclaimResource(bool*)
+0000000000024c74 T aidl::android::media::IResourceManagerClientDefault::getName(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*)
+0000000000024ca8 T aidl::android::media::IResourceManagerClientDefault::asBinder()
+0000000000024cb0 T aidl::android::media::IResourceManagerClientDefault::isRemote()
+00000000000271f8 T aidl::android::media::IResourceManagerServiceDefault::addResource(int, int, long, std::__1::shared_ptr<aidl::android::media::IResourceManagerClient> const&, std::__1::vector<aidl::android::media::MediaResourceParcel, std::__1::allocator<aidl::android::media::MediaResourceParcel>> const&)
+00000000000272c8 T aidl::android::media::IResourceManagerServiceDefault::overridePid(int, int)
+0000000000027260 T aidl::android::media::IResourceManagerServiceDefault::removeClient(int, long)
+000000000002722c T aidl::android::media::IResourceManagerServiceDefault::removeResource(int, long, std::__1::vector<aidl::android::media::MediaResourceParcel, std::__1::allocator<aidl::android::media::MediaResourceParcel>> const&)
+0000000000027294 T aidl::android::media::IResourceManagerServiceDefault::reclaimResource(int, std::__1::vector<aidl::android::media::MediaResourceParcel, std::__1::allocator<aidl::android::media::MediaResourceParcel>> const&, bool*)
+00000000000272fc T aidl::android::media::IResourceManagerServiceDefault::markClientForPendingRemoval(int, long)
+0000000000027330 T aidl::android::media::IResourceManagerServiceDefault::reclaimResourcesFromClientsPendingRemoval(int)
+00000000000271c4 T aidl::android::media::IResourceManagerServiceDefault::config(std::__1::vector<aidl::android::media::MediaResourcePolicyParcel, std::__1::allocator<aidl::android::media::MediaResourcePolicyParcel>> const&)
+0000000000027364 T aidl::android::media::IResourceManagerServiceDefault::asBinder()
+000000000002736c T aidl::android::media::IResourceManagerServiceDefault::isRemote()
+                 U android::VectorImpl::appendArray(void const*, unsigned long)
+                 U android::VectorImpl::finish_vector()
+                 U android::VectorImpl::insertAt(void const*, unsigned long, unsigned long)
+                 U android::VectorImpl::VectorImpl(android::VectorImpl const&)
+                 U android::VectorImpl::VectorImpl(unsigned long, unsigned int)
+                 U android::VectorImpl::~VectorImpl()
+                 U android::VectorImpl::operator=(android::VectorImpl const&)
+                 U android::encodeBase64(void const*, unsigned long, android::AString*)
+0000000000014d80 T android::SharedLibrary::SharedLibrary(android::String8 const&)
+0000000000014d80 T android::SharedLibrary::SharedLibrary(android::String8 const&)
+0000000000014e04 T android::SharedLibrary::~SharedLibrary()
+0000000000014dc4 T android::SharedLibrary::~SharedLibrary()
+0000000000014dc4 T android::SharedLibrary::~SharedLibrary()
+                 U android::sp_report_race()
+                 U android::MediaDrmMetrics::SetSessionEnd(android::Vector<unsigned char> const&)
+                 U android::MediaDrmMetrics::SetSessionStart(android::Vector<unsigned char> const&)
+                 U android::MediaDrmMetrics::GetSerializedMetrics(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*)
+                 U android::MediaDrmMetrics::MediaDrmMetrics()
+                 U android::SortedVectorImpl::add(void const*)
+                 U android::SortedVectorImpl::remove(void const*)
+                 U android::SortedVectorImpl::SortedVectorImpl(unsigned long, unsigned int)
+                 U android::SortedVectorImpl::~SortedVectorImpl()
+                 U android::SortedVectorImpl::operator=(android::SortedVectorImpl const&)
+0000000000013014 T android::getDrmPluginPath()
+0000000000013094 T android::isEqualSessionId(android::Vector<unsigned char> const&, android::Vector<unsigned char> const&)
+000000000001369c T android::DrmSessionManager::addSession(int, std::__1::shared_ptr<aidl::android::media::IResourceManagerClient> const&, android::Vector<unsigned char> const&)
+000000000001425c T android::DrmSessionManager::binderDied()
+00000000000139d0 T android::DrmSessionManager::useSession(android::Vector<unsigned char> const&)
+0000000000013c54 T android::DrmSessionManager::removeSession(android::Vector<unsigned char> const&)
+0000000000013ea8 T android::DrmSessionManager::reclaimSession(int)
+00000000000131fc T android::DrmSessionManager::init()
+00000000000130e0 T android::DrmSessionManager::Instance()
+0000000000013428 T android::DrmSessionManager::DrmSessionManager(std::__1::shared_ptr<aidl::android::media::IResourceManagerService> const&)
+00000000000132c8 T android::DrmSessionManager::DrmSessionManager()
+0000000000013428 T android::DrmSessionManager::DrmSessionManager(std::__1::shared_ptr<aidl::android::media::IResourceManagerService> const&)
+00000000000132c8 T android::DrmSessionManager::DrmSessionManager()
+0000000000013678 T android::DrmSessionManager::~DrmSessionManager()
+0000000000013560 T android::DrmSessionManager::~DrmSessionManager()
+0000000000013560 T android::DrmSessionManager::~DrmSessionManager()
+                 U android::reportDrmPluginMetrics(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, android::String8 const&, android::String8 const&, unsigned int)
+                 U android::sp_report_stack_pointer()
+000000000001319c W android::sp<android::DrmSessionManager>::sp(android::DrmSessionManager*)
+00000000000131e8 W android::sp<android::DrmSessionManager>::~sp()
+000000000001df38 W android::List<android::Vector<unsigned char>>::operator=(android::List<android::Vector<unsigned char>> const&)
+                 U android::hidl::base::V1_0::IBase::linkToDeath(android::sp<android::hardware::hidl_death_recipient> const&, unsigned long)
+                 U android::hidl::base::V1_0::IBase::getDebugInfo(std::__1::function<void (android::hidl::base::V1_0::DebugInfo const&)>)
+                 U android::hidl::base::V1_0::IBase::getHashChain(std::__1::function<void (android::hardware::hidl_vec<android::hardware::hidl_array<unsigned char, 32ul>> const&)>)
+                 U android::hidl::base::V1_0::IBase::unlinkToDeath(android::sp<android::hardware::hidl_death_recipient> const&)
+                 U android::hidl::base::V1_0::IBase::interfaceChain(std::__1::function<void (android::hardware::hidl_vec<android::hardware::hidl_string> const&)>)
+                 U android::hidl::base::V1_0::IBase::interfaceDescriptor(std::__1::function<void (android::hardware::hidl_string const&)>)
+                 U android::hidl::base::V1_0::IBase::notifySyspropsChanged()
+                 U android::hidl::base::V1_0::IBase::setHALInstrumentation()
+                 U android::hidl::base::V1_0::IBase::ping()
+                 U android::hidl::base::V1_0::IBase::debug(android::hardware::hidl_handle const&, android::hardware::hidl_vec<android::hardware::hidl_string> const&)
+                 U android::hidl::manager::V1_2::IServiceManager::getService(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)
+000000000001a7c8 T android::DrmHal::getMetrics(android::sp<android::IDrmMetricsConsumer> const&)
+0000000000018cac T android::DrmHal::removeKeys(android::Vector<unsigned char> const&)
+0000000000017bd8 T android::DrmHal::openSession(android::DrmPlugin::SecurityLevel, android::Vector<unsigned char>&)
+0000000000018dc8 T android::DrmHal::restoreKeys(android::Vector<unsigned char> const&, android::Vector<unsigned char> const&)
+00000000000166c4 T android::DrmHal::setListener(android::sp<android::IDrmClient> const&)
+0000000000018218 T android::DrmHal::closeSession(android::Vector<unsigned char> const&)
+0000000000017750 T android::DrmHal::createPlugin(unsigned char const*, android::String8 const&)
+0000000000017bc0 T android::DrmHal::destroyPlugin()
+0000000000018498 T android::DrmHal::getKeyRequest(android::Vector<unsigned char> const&, android::Vector<unsigned char> const&, android::String8 const&, android::DrmPlugin::KeyType, android::KeyedVector<android::String8, android::String8> const&, android::Vector<unsigned char>&, android::String8&, android::DrmPlugin::KeyRequestType*)
+0000000000019640 T android::DrmHal::getSecureStop(android::Vector<unsigned char> const&, android::Vector<unsigned char>&)
+000000000001657c T android::DrmHal::makeDrmPlugin(android::sp<android::hardware::drm::V1_0::IDrmFactory> const&, unsigned char const*, android::String8 const&)
+000000000001942c T android::DrmHal::getSecureStops(android::List<android::Vector<unsigned char>>&)
+0000000000016be8 T android::DrmHal::sendKeysChange(android::hardware::hidl_vec<unsigned char> const&, android::hardware::hidl_vec<android::hardware::drm::V1_0::KeyStatus> const&, bool)
+000000000001ab74 T android::DrmHal::setMacAlgorithm(android::Vector<unsigned char> const&, android::String8 const&)
+0000000000014ec8 T android::DrmHal::DrmSessionClient::reclaimResource(bool*)
+0000000000015058 T android::DrmHal::DrmSessionClient::getName(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*)
+00000000000153ac T android::DrmHal::DrmSessionClient::~DrmSessionClient()
+00000000000152ec T android::DrmHal::DrmSessionClient::~DrmSessionClient()
+00000000000152ec T android::DrmHal::DrmSessionClient::~DrmSessionClient()
+0000000000019530 T android::DrmHal::getSecureStopIds(android::List<android::Vector<unsigned char>>&)
+00000000000154c4 T android::DrmHal::makeDrmFactories()
+0000000000019918 T android::DrmHal::removeSecureStop(android::Vector<unsigned char> const&)
+00000000000156c8 T android::DrmHal::closeOpenSessions()
+0000000000018aa0 T android::DrmHal::provideKeyResponse(android::Vector<unsigned char> const&, android::Vector<unsigned char> const&, android::Vector<unsigned char>&)
+0000000000019794 T android::DrmHal::releaseSecureStops(android::Vector<unsigned char> const&)
+0000000000016f00 T android::DrmHal::sendKeysChange_1_2(android::hardware::hidl_vec<unsigned char> const&, android::hardware::hidl_vec<android::hardware::drm::V1_2::KeyStatus> const&, bool)
+000000000001aa10 T android::DrmHal::setCipherAlgorithm(android::Vector<unsigned char> const&, android::String8 const&)
+00000000000190c8 T android::DrmHal::getProvisionRequest(android::String8 const&, android::String8 const&, android::Vector<unsigned char>&, android::String8&)
+0000000000019a40 T android::DrmHal::removeAllSecureStops()
+000000000001a0dc T android::DrmHal::removeOfflineLicense(android::Vector<unsigned char> const&)
+0000000000016ae0 T android::DrmHal::sendExpirationUpdate(android::hardware::hidl_vec<unsigned char> const&, long)
+0000000000017380 T android::DrmHal::sendSessionLostState(android::hardware::hidl_vec<unsigned char> const&)
+000000000001764c T android::DrmHal::isCryptoSchemeSupported(unsigned char const*, android::String8 const&, android::DrmPlugin::SecurityLevel, bool*)
+00000000000192bc T android::DrmHal::provideProvisionResponse(android::Vector<unsigned char> const&, android::Vector<unsigned char>&, android::Vector<unsigned char>&)
+0000000000017480 T android::DrmHal::matchMimeTypeAndSecurityLevel(android::sp<android::hardware::drm::V1_0::IDrmFactory> const&, unsigned char const*, android::String8 const&, android::DrmPlugin::SecurityLevel, bool*)
+000000000001b160 T android::DrmHal::sign(android::Vector<unsigned char> const&, android::Vector<unsigned char> const&, android::Vector<unsigned char> const&, android::Vector<unsigned char>&)
+000000000002d560 B android::DrmHal::mLock
+000000000001b364 T android::DrmHal::verify(android::Vector<unsigned char> const&, android::Vector<unsigned char> const&, android::Vector<unsigned char> const&, android::Vector<unsigned char> const&, bool&)
+0000000000015dc0 T android::DrmHal::cleanup()
+000000000001af1c T android::DrmHal::decrypt(android::Vector<unsigned char> const&, android::Vector<unsigned char> const&, android::Vector<unsigned char> const&, android::Vector<unsigned char> const&, android::Vector<unsigned char>&)
+000000000001acd8 T android::DrmHal::encrypt(android::Vector<unsigned char> const&, android::Vector<unsigned char> const&, android::Vector<unsigned char> const&, android::Vector<unsigned char> const&, android::Vector<unsigned char>&)
+000000000001b5a8 T android::DrmHal::signRSA(android::Vector<unsigned char> const&, android::String8 const&, android::Vector<unsigned char> const&, android::Vector<unsigned char> const&, android::Vector<unsigned char>&)
+0000000000016750 T android::DrmHal::sendEvent(android::hardware::drm::V1_0::EventType, android::hardware::hidl_vec<unsigned char> const&, android::hardware::hidl_vec<unsigned char> const&)
+0000000000015620 T android::DrmHal::DrmHal()
+00000000000153d0 T android::DrmHal::DrmHal()
+0000000000015d10 T android::DrmHal::~DrmHal()
+0000000000015c7c T android::DrmHal::~DrmHal()
+0000000000015900 T android::DrmHal::~DrmHal()
+                 U android::AString::erase(unsigned long, unsigned long)
+                 U android::AString::AString(android::String8 const&)
+                 U android::AString::AString()
+                 U android::AString::~AString()
+                 U android::AString::operator=(android::AString const&)
+                 U android::RefBase::onFirstRef()
+                 U android::RefBase::renameRefs(unsigned long, android::ReferenceRenamer const&)
+                 U android::RefBase::renameRefId(android::RefBase*, void const*, void const*)
+                 U android::RefBase::weakref_type::attemptIncStrong(void const*)
+                 U android::RefBase::weakref_type::decWeak(void const*)
+                 U android::RefBase::onLastWeakRef(void const*)
+                 U android::RefBase::onLastStrongRef(void const*)
+                 U android::RefBase::onIncStrongAttempted(unsigned int, void const*)
+                 U android::RefBase::RefBase()
+                 U android::RefBase::~RefBase()
+                 U android::String8::appendFormat(char const*, ...)
+                 U android::String8::setTo(char const*)
+                 U android::String8::setTo(android::String8 const&)
+                 U android::String8::append(char const*)
+                 U android::String8::append(android::String8 const&)
+                 U android::String8::String8(char const*)
+                 U android::String8::String8(android::String8 const&)
+                 U android::String8::String8()
+                 U android::String8::~String8()
+00000000000214e4 T android::DrmUtils::MakeCrypto(int*)
+0000000000021420 T android::DrmUtils::UseDrmService()
+00000000000219c8 T android::DrmUtils::MakeDrmPlugins(unsigned char const*, char const*)
+0000000000021578 T android::DrmUtils::MakeDrmFactories(unsigned char const*)
+000000000002205c T android::DrmUtils::MakeCryptoPlugins(unsigned char const*, void const*, unsigned long)
+0000000000021c0c T android::DrmUtils::MakeCryptoFactories(unsigned char const*)
+0000000000021448 T android::DrmUtils::MakeDrm(int*)
+                 U android::hardware::hidl_handle::hidl_handle(native_handle const*)
+                 U android::hardware::hidl_handle::~hidl_handle()
+                 U android::hardware::hidl_string::hidl_string(android::hardware::hidl_string&&)
+                 U android::hardware::hidl_string::hidl_string(char const*)
+                 U android::hardware::hidl_string::hidl_string(android::hardware::hidl_string const&)
+                 U android::hardware::hidl_string::hidl_string()
+                 U android::hardware::hidl_string::~hidl_string()
+                 U android::hardware::hidl_string::operator=(android::hardware::hidl_string&&)
+                 U android::hardware::hidl_string::operator=(android::hardware::hidl_string const&)
+                 U android::hardware::defaultServiceManager1_2()
+                 U android::hardware::drm::V1_0::IDrmFactory::descriptor
+                 U android::hardware::drm::V1_0::IDrmFactory::getService(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)
+                 U android::hardware::drm::V1_0::ICryptoFactory::descriptor
+                 U android::hardware::drm::V1_0::ICryptoFactory::getService(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)
+                 U android::hardware::drm::V1_0::IDrmPluginListener::linkToDeath(android::sp<android::hardware::hidl_death_recipient> const&, unsigned long)
+                 U android::hardware::drm::V1_0::IDrmPluginListener::getDebugInfo(std::__1::function<void (android::hidl::base::V1_0::DebugInfo const&)>)
+                 U android::hardware::drm::V1_0::IDrmPluginListener::getHashChain(std::__1::function<void (android::hardware::hidl_vec<android::hardware::hidl_array<unsigned char, 32ul>> const&)>)
+                 U android::hardware::drm::V1_0::IDrmPluginListener::unlinkToDeath(android::sp<android::hardware::hidl_death_recipient> const&)
+                 U android::hardware::drm::V1_0::IDrmPluginListener::interfaceChain(std::__1::function<void (android::hardware::hidl_vec<android::hardware::hidl_string> const&)>)
+                 U android::hardware::drm::V1_0::IDrmPluginListener::interfaceDescriptor(std::__1::function<void (android::hardware::hidl_string const&)>)
+                 U android::hardware::drm::V1_0::IDrmPluginListener::notifySyspropsChanged()
+                 U android::hardware::drm::V1_0::IDrmPluginListener::setHALInstrumentation()
+                 U android::hardware::drm::V1_0::IDrmPluginListener::ping()
+                 U android::hardware::drm::V1_0::IDrmPluginListener::debug(android::hardware::hidl_handle const&, android::hardware::hidl_vec<android::hardware::hidl_string> const&)
+                 U android::hardware::drm::V1_1::IDrmPlugin::castFrom(android::sp<android::hardware::drm::V1_0::IDrmPlugin> const&, bool)
+                 U android::hardware::drm::V1_1::IDrmFactory::descriptor
+                 U android::hardware::drm::V1_1::IDrmFactory::getService(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)
+                 U android::hardware::drm::V1_1::ICryptoFactory::descriptor
+                 U android::hardware::drm::V1_1::ICryptoFactory::getService(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)
+                 U android::hardware::drm::V1_2::IDrmPlugin::castFrom(android::sp<android::hardware::drm::V1_0::IDrmPlugin> const&, bool)
+                 U android::hardware::drm::V1_2::IDrmFactory::descriptor
+                 U android::hardware::drm::V1_2::IDrmFactory::getService(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)
+                 U android::hardware::drm::V1_2::IDrmFactory::castFrom(android::sp<android::hardware::drm::V1_0::IDrmFactory> const&, bool)
+                 U android::hardware::drm::V1_2::ICryptoPlugin::castFrom(android::sp<android::hardware::drm::V1_0::ICryptoPlugin> const&, bool)
+                 U android::hardware::drm::V1_2::ICryptoFactory::descriptor
+                 U android::hardware::drm::V1_2::ICryptoFactory::getService(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)
+                 U android::hardware::drm::V1_2::IDrmPluginListener::linkToDeath(android::sp<android::hardware::hidl_death_recipient> const&, unsigned long)
+                 U android::hardware::drm::V1_2::IDrmPluginListener::getDebugInfo(std::__1::function<void (android::hidl::base::V1_0::DebugInfo const&)>)
+                 U android::hardware::drm::V1_2::IDrmPluginListener::getHashChain(std::__1::function<void (android::hardware::hidl_vec<android::hardware::hidl_array<unsigned char, 32ul>> const&)>)
+                 U android::hardware::drm::V1_2::IDrmPluginListener::unlinkToDeath(android::sp<android::hardware::hidl_death_recipient> const&)
+                 U android::hardware::drm::V1_2::IDrmPluginListener::interfaceChain(std::__1::function<void (android::hardware::hidl_vec<android::hardware::hidl_string> const&)>)
+                 U android::hardware::drm::V1_2::IDrmPluginListener::interfaceDescriptor(std::__1::function<void (android::hardware::hidl_string const&)>)
+                 U android::hardware::drm::V1_2::IDrmPluginListener::notifySyspropsChanged()
+                 U android::hardware::drm::V1_2::IDrmPluginListener::setHALInstrumentation()
+                 U android::hardware::drm::V1_2::IDrmPluginListener::ping()
+                 U android::hardware::drm::V1_2::IDrmPluginListener::debug(android::hardware::hidl_handle const&, android::hardware::hidl_vec<android::hardware::hidl_string> const&)
+                 U android::hardware::drm::V1_3::IDrmFactory::descriptor
+                 U android::hardware::drm::V1_3::IDrmFactory::getService(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)
+                 U android::hardware::drm::V1_3::ICryptoFactory::descriptor
+                 U android::hardware::drm::V1_3::ICryptoFactory::getService(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)
+                 U android::hardware::details::return_status::~return_status()
+                 U android::hardware::details::return_status::operator=(android::hardware::details::return_status&&)
+                 U android::hardware::details::logAlwaysFatal(char const*)
+000000000001fb54 T android::CryptoHal::setHeapBase(android::sp<android::hardware::HidlMemory> const&)
+000000000001f7c0 T android::CryptoHal::createPlugin(unsigned char const*, void const*, unsigned long)
+000000000001fc90 T android::CryptoHal::clearHeapBase(int)
+000000000001f9bc T android::CryptoHal::destroyPlugin()
+000000000001f530 T android::CryptoHal::makeCryptoPlugin(android::sp<android::hardware::drm::V1_0::ICryptoFactory> const&, unsigned char const*, void const*, unsigned long)
+00000000000204e4 T android::CryptoHal::notifyResolution(unsigned int, unsigned int)
+000000000001fdc0 T android::CryptoHal::checkSharedBuffer(android::hardware::drm::V1_0::SharedBuffer const&)
+0000000000020580 T android::CryptoHal::setMediaDrmSession(android::Vector<unsigned char> const&)
+000000000001f1ac T android::CryptoHal::makeCryptoFactories()
+000000000001f6ec T android::CryptoHal::isCryptoSchemeSupported(unsigned char const*)
+000000000001fec0 T android::CryptoHal::decrypt(unsigned char const*, unsigned char const*, android::CryptoPlugin::Mode, android::CryptoPlugin::Pattern const&, android::hardware::drm::V1_0::SharedBuffer const&, unsigned long, android::CryptoPlugin::SubSample const*, unsigned long, android::hardware::drm::V1_0::DestinationBuffer const&, android::AString*)
+000000000001f128 T android::CryptoHal::CryptoHal()
+000000000001f128 T android::CryptoHal::CryptoHal()
+000000000001f50c T android::CryptoHal::~CryptoHal()
+000000000001f420 T android::CryptoHal::~CryptoHal()
+000000000001f420 T android::CryptoHal::~CryptoHal()
+0000000000028130 T aidl::android::media::MediaResourceParcel::writeToParcel(AParcel*) const
+0000000000028488 T aidl::android::media::MediaResourcePolicyParcel::writeToParcel(AParcel*) const
+000000000001d658 W android::SortedVector<android::key_value_pair_t<android::String8, android::String8>>::do_compare(void const*, void const*) const
+000000000001d520 W android::SortedVector<android::key_value_pair_t<android::String8, android::String8>>::do_destroy(void*, unsigned long) const
+000000000001d4e0 W android::SortedVector<android::key_value_pair_t<android::String8, android::String8>>::do_construct(void*, unsigned long) const
+000000000001d610 W android::SortedVector<android::key_value_pair_t<android::String8, android::String8>>::do_move_forward(void*, void const*, unsigned long) const
+000000000001d634 W android::SortedVector<android::key_value_pair_t<android::String8, android::String8>>::do_move_backward(void*, void const*, unsigned long) const
+000000000001d560 W android::SortedVector<android::key_value_pair_t<android::String8, android::String8>>::do_copy(void*, void const*, unsigned long) const
+000000000001d5b8 W android::SortedVector<android::key_value_pair_t<android::String8, android::String8>>::do_splat(void*, void const*, unsigned long) const
+0000000000020790 W android::SortedVector<android::key_value_pair_t<int, unsigned long>>::do_compare(void const*, void const*) const
+00000000000206fc W android::SortedVector<android::key_value_pair_t<int, unsigned long>>::do_destroy(void*, unsigned long) const
+00000000000206f8 W android::SortedVector<android::key_value_pair_t<int, unsigned long>>::do_construct(void*, unsigned long) const
+0000000000020748 W android::SortedVector<android::key_value_pair_t<int, unsigned long>>::do_move_forward(void*, void const*, unsigned long) const
+000000000002076c W android::SortedVector<android::key_value_pair_t<int, unsigned long>>::do_move_backward(void*, void const*, unsigned long) const
+0000000000020700 W android::SortedVector<android::key_value_pair_t<int, unsigned long>>::do_copy(void*, void const*, unsigned long) const
+0000000000020724 W android::SortedVector<android::key_value_pair_t<int, unsigned long>>::do_splat(void*, void const*, unsigned long) const
+0000000000014e5c T android::SharedLibrary::lookup(char const*) const
+0000000000014ea0 T android::SharedLibrary::lastError() const
+0000000000014e4c T android::SharedLibrary::operator!() const
+                 U android::SortedVectorImpl::indexOf(void const*) const
+00000000000140d8 T android::DrmSessionManager::containsSession(android::Vector<unsigned char> const&) const
+00000000000140a0 T android::DrmSessionManager::getSessionCount() const
+0000000000019b50 T android::DrmHal::getHdcpLevels(android::DrmPlugin::HdcpLevel*, android::DrmPlugin::HdcpLevel*) const
+0000000000018f50 T android::DrmHal::queryKeyStatus(android::Vector<unsigned char> const&, android::KeyedVector<android::String8, android::String8>&) const
+0000000000019e4c T android::DrmHal::getSecurityLevel(android::Vector<unsigned char> const&, android::DrmPlugin::SecurityLevel*) const
+000000000001a374 T android::DrmHal::getPropertyString(android::String8 const&, android::String8&) const
+000000000001a56c T android::DrmHal::setPropertyString(android::String8 const&, android::String8 const&) const
+0000000000019d08 T android::DrmHal::getNumberOfSessions(unsigned int*, unsigned int*) const
+0000000000015f78 T android::DrmHal::reportPluginMetrics() const
+000000000001a3d0 T android::DrmHal::getPropertyByteArray(android::String8 const&, android::Vector<unsigned char>&) const
+000000000001a688 T android::DrmHal::setPropertyByteArray(android::String8 const&, android::Vector<unsigned char> const&) const
+000000000001a204 T android::DrmHal::getOfflineLicenseState(android::Vector<unsigned char> const&, android::DrmPlugin::OfflineLicenseState*) const
+0000000000016230 T android::DrmHal::reportFrameworkMetrics() const
+00000000000151e4 T android::DrmHal::getPropertyStringInternal(android::String8 const&, android::String8&) const
+0000000000019fcc T android::DrmHal::getOfflineLicenseKeySetIds(android::List<android::Vector<unsigned char>>&) const
+000000000001a42c T android::DrmHal::getPropertyByteArrayInternal(android::String8 const&, android::Vector<unsigned char>&) const
+00000000000166bc T android::DrmHal::initCheck() const
+0000000000020804 W android::Vector<android::sp<android::hardware::drm::V1_0::ICryptoFactory>>::do_destroy(void*, unsigned long) const
+00000000000207ec W android::Vector<android::sp<android::hardware::drm::V1_0::ICryptoFactory>>::do_construct(void*, unsigned long) const
+0000000000020924 W android::Vector<android::sp<android::hardware::drm::V1_0::ICryptoFactory>>::do_move_forward(void*, void const*, unsigned long) const
+00000000000209a4 W android::Vector<android::sp<android::hardware::drm::V1_0::ICryptoFactory>>::do_move_backward(void*, void const*, unsigned long) const
+0000000000020858 W android::Vector<android::sp<android::hardware::drm::V1_0::ICryptoFactory>>::do_copy(void*, void const*, unsigned long) const
+00000000000208c0 W android::Vector<android::sp<android::hardware::drm::V1_0::ICryptoFactory>>::do_splat(void*, void const*, unsigned long) const
+0000000000014ca8 W android::Vector<unsigned char>::do_destroy(void*, unsigned long) const
+0000000000014ca4 W android::Vector<unsigned char>::do_construct(void*, unsigned long) const
+0000000000014d40 W android::Vector<unsigned char>::do_move_forward(void*, void const*, unsigned long) const
+0000000000014d60 W android::Vector<unsigned char>::do_move_backward(void*, void const*, unsigned long) const
+0000000000014cac W android::Vector<unsigned char>::do_copy(void*, void const*, unsigned long) const
+0000000000014ccc W android::Vector<unsigned char>::do_splat(void*, void const*, unsigned long) const
+                 U android::AString::size() const
+                 U android::AString::c_str() const
+                 U android::AString::endsWith(char const*) const
+                 U android::RefBase::createWeak(void const*) const
+                 U android::RefBase::decStrong(void const*) const
+                 U android::RefBase::incStrong(void const*) const
+                 U android::String8::length() const
+                 U android::hardware::hidl_string::c_str() const
+                 U android::hardware::details::return_status::onValueRetrieval() const
+000000000001fa6c T android::CryptoHal::requiresSecureDecoderComponent(char const*) const
+000000000001f6e4 T android::CryptoHal::initCheck() const
+                 U std::__1::__shared_weak_count::__get_deleter(std::type_info const&) const
+                 U std::__1::__vector_base_common<true>::__throw_length_error() const
+                 U std::__1::__vector_base_common<true>::__throw_out_of_range() const
+                 U std::__1::__basic_string_common<true>::__throw_length_error() const
+0000000000024b5c W std::__1::shared_ptr<aidl::android::media::IResourceManagerClient>::~shared_ptr()
+00000000000270e0 W std::__1::shared_ptr<aidl::android::media::IResourceManagerService>::~shared_ptr()
+                 U std::__1::__call_once(unsigned long volatile&, void*, void (*)(void*))
+                 U std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::assign(char const*)
+                 U std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::resize(unsigned long, char)
+0000000000014898 W void std::__1::__tree_remove<std::__1::__tree_node_base<void*>*>(std::__1::__tree_node_base<void*>*, std::__1::__tree_node_base<void*>*)
+                 U std::__1::__shared_weak_count::__release_weak()
+                 U std::__1::__shared_weak_count::lock()
+                 U std::__1::__shared_weak_count::~__shared_weak_count()
+000000000001c854 W std::__1::__shared_ptr_pointer<ndk::SharedRefBase*, std::__1::default_delete<ndk::SharedRefBase>, std::__1::allocator<ndk::SharedRefBase>>::__on_zero_shared()
+000000000001c86c W std::__1::__shared_ptr_pointer<ndk::SharedRefBase*, std::__1::default_delete<ndk::SharedRefBase>, std::__1::allocator<ndk::SharedRefBase>>::__on_zero_shared_weak()
+00000000000146f8 W void std::__1::__tree_balance_after_insert<std::__1::__tree_node_base<void*>*>(std::__1::__tree_node_base<void*>*, std::__1::__tree_node_base<void*>*)
+                 U std::__1::mutex::lock()
+                 U std::__1::mutex::unlock()
+                 U std::__1::mutex::~mutex()
+000000000001ba0c W std::__1::__tree<std::__1::__value_type<android::hardware::drm::V1_0::EventType, long>, std::__1::__map_value_compare<android::hardware::drm::V1_0::EventType, std::__1::__value_type<android::hardware::drm::V1_0::EventType, long>, std::__1::less<android::hardware::drm::V1_0::EventType>, true>, std::__1::allocator<std::__1::__value_type<android::hardware::drm::V1_0::EventType, long>>>::destroy(std::__1::__tree_node<std::__1::__value_type<android::hardware::drm::V1_0::EventType, long>, void*>*)
+000000000001ba4c W std::__1::__tree<std::__1::__value_type<android::hardware::drm::V1_2::KeyStatusType, long>, std::__1::__map_value_compare<android::hardware::drm::V1_2::KeyStatusType, std::__1::__value_type<android::hardware::drm::V1_2::KeyStatusType, long>, std::__1::less<android::hardware::drm::V1_2::KeyStatusType>, true>, std::__1::allocator<std::__1::__value_type<android::hardware::drm::V1_2::KeyStatusType, long>>>::destroy(std::__1::__tree_node<std::__1::__value_type<android::hardware::drm::V1_2::KeyStatusType, long>, void*>*)
+000000000001b97c W std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<long, long>>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<long, long>>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<long, long>>>>::destroy(std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::pair<long, long>>, void*>*)
+0000000000014568 W std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>, android::SessionInfo>, std::__1::__tree_node<std::__1::__value_type<std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>, android::SessionInfo>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>, android::SessionInfo>, std::__1::__map_value_compare<std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>, std::__1::__value_type<std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>, android::SessionInfo>, std::__1::less<std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>, android::SessionInfo>>>::__emplace_unique_key_args<std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>&&>, std::__1::tuple<>>(std::__1::vector<unsigned char, std::__1::allocator<unsigned char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>&&>&&, std::__1::tuple<>&&)
+00000000000142e4 W std::__1::__tree<std::__1::__value_type<std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>, android::SessionInfo>, std::__1::__map_value_compare<std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>, std::__1::__value_type<std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>, android::SessionInfo>, std::__1::less<std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>, android::SessionInfo>>>::destroy(std::__1::__tree_node<std::__1::__value_type<std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>, android::SessionInfo>, void*>*)
+000000000001ba8c W std::__1::__tree<std::__1::__value_type<int, std::__1::unique_ptr<android::EventStatistics, std::__1::default_delete<android::EventStatistics>>>, std::__1::__map_value_compare<int, std::__1::__value_type<int, std::__1::unique_ptr<android::EventStatistics, std::__1::default_delete<android::EventStatistics>>>, std::__1::less<int>, true>, std::__1::allocator<std::__1::__value_type<int, std::__1::unique_ptr<android::EventStatistics, std::__1::default_delete<android::EventStatistics>>>>>::destroy(std::__1::__tree_node<std::__1::__value_type<int, std::__1::unique_ptr<android::EventStatistics, std::__1::default_delete<android::EventStatistics>>>, void*>*)
+000000000001b9cc W std::__1::__tree<std::__1::__value_type<int, long>, std::__1::__map_value_compare<int, std::__1::__value_type<int, long>, std::__1::less<int>, true>, std::__1::allocator<std::__1::__value_type<int, long>>>::destroy(std::__1::__tree_node<std::__1::__value_type<int, long>, void*>*)
+0000000000014334 W void std::__1::vector<aidl::android::media::MediaResourceParcel, std::__1::allocator<aidl::android::media::MediaResourceParcel>>::__push_back_slow_path<aidl::android::media::MediaResourceParcel const&>(aidl::android::media::MediaResourceParcel const&)
+0000000000027a70 W std::__1::vector<aidl::android::media::MediaResourceParcel, std::__1::allocator<aidl::android::media::MediaResourceParcel>>::__append(unsigned long)
+0000000000027700 W std::__1::vector<aidl::android::media::MediaResourcePolicyParcel, std::__1::allocator<aidl::android::media::MediaResourcePolicyParcel>>::__append(unsigned long)
+000000000001c358 W void std::__1::vector<android::DrmKeyStatus, std::__1::allocator<android::DrmKeyStatus>>::__push_back_slow_path<android::DrmKeyStatus>(android::DrmKeyStatus&&)
+0000000000023190 W void std::__1::vector<android::sp<android::hardware::drm::V1_0::IDrmPlugin>, std::__1::allocator<android::sp<android::hardware::drm::V1_0::IDrmPlugin>>>::__push_back_slow_path<android::sp<android::hardware::drm::V1_0::IDrmPlugin>>(android::sp<android::hardware::drm::V1_0::IDrmPlugin>&&)
+000000000001bd84 W void std::__1::vector<android::sp<android::hardware::drm::V1_0::IDrmFactory>, std::__1::allocator<android::sp<android::hardware::drm::V1_0::IDrmFactory>>>::__push_back_slow_path<android::sp<android::hardware::drm::V1_0::IDrmFactory> const&>(android::sp<android::hardware::drm::V1_0::IDrmFactory> const&)
+0000000000022a74 W void std::__1::vector<android::sp<android::hardware::drm::V1_0::IDrmFactory>, std::__1::allocator<android::sp<android::hardware::drm::V1_0::IDrmFactory>>>::__push_back_slow_path<android::sp<android::hardware::drm::V1_0::IDrmFactory>>(android::sp<android::hardware::drm::V1_0::IDrmFactory>&&)
+0000000000023f00 W void std::__1::vector<android::sp<android::hardware::drm::V1_0::ICryptoPlugin>, std::__1::allocator<android::sp<android::hardware::drm::V1_0::ICryptoPlugin>>>::__push_back_slow_path<android::sp<android::hardware::drm::V1_0::ICryptoPlugin>>(android::sp<android::hardware::drm::V1_0::ICryptoPlugin>&&)
+0000000000023494 W void std::__1::vector<android::sp<android::hardware::drm::V1_0::ICryptoFactory>, std::__1::allocator<android::sp<android::hardware::drm::V1_0::ICryptoFactory>>>::__push_back_slow_path<android::sp<android::hardware::drm::V1_0::ICryptoFactory> const&>(android::sp<android::hardware::drm::V1_0::ICryptoFactory> const&)
+00000000000237e4 W void std::__1::vector<android::sp<android::hardware::drm::V1_0::ICryptoFactory>, std::__1::allocator<android::sp<android::hardware::drm::V1_0::ICryptoFactory>>>::__push_back_slow_path<android::sp<android::hardware::drm::V1_0::ICryptoFactory>>(android::sp<android::hardware::drm::V1_0::ICryptoFactory>&&)
+000000000001bb00 W void std::__1::vector<android::hardware::drm::V1_0::KeyValue, std::__1::allocator<android::hardware::drm::V1_0::KeyValue>>::__push_back_slow_path<android::hardware::drm::V1_0::KeyValue const&>(android::hardware::drm::V1_0::KeyValue const&)
+0000000000020ffc W void std::__1::vector<android::hardware::drm::V1_0::SubSample, std::__1::allocator<android::hardware::drm::V1_0::SubSample>>::__push_back_slow_path<android::hardware::drm::V1_0::SubSample const&>(android::hardware::drm::V1_0::SubSample const&)
+000000000001bfcc W void std::__1::vector<android::hardware::drm::V1_2::KeyStatus, std::__1::allocator<android::hardware::drm::V1_2::KeyStatus>>::__push_back_slow_path<android::hardware::drm::V1_2::KeyStatus>(android::hardware::drm::V1_2::KeyStatus&&)
+000000000001c870 W void std::__1::vector<std::__1::shared_ptr<android::DrmHal::DrmSessionClient>, std::__1::allocator<std::__1::shared_ptr<android::DrmHal::DrmSessionClient>>>::__push_back_slow_path<std::__1::shared_ptr<android::DrmHal::DrmSessionClient> const&>(std::__1::shared_ptr<android::DrmHal::DrmSessionClient> const&)
+0000000000028258 W std::__1::vector<signed char, std::__1::allocator<signed char>>::__append(unsigned long)
+000000000002a418 D construction vtable for android::IDrm-in-android::DrmHal
+000000000002a7e8 D construction vtable for android::hidl::base::V1_0::IBase-in-android::DrmHal
+000000000002a6e8 D construction vtable for android::hardware::drm::V1_0::IDrmPluginListener-in-android::DrmHal
+000000000002a5d8 D construction vtable for android::hardware::drm::V1_2::IDrmPluginListener-in-android::DrmHal
+000000000002a3c0 D VTT for android::DrmHal
+000000000002b598 V vtable for ndk::BnCInterface<aidl::android::media::IResourceManagerClient>
+000000000002b878 V vtable for ndk::BnCInterface<aidl::android::media::IResourceManagerService>
+000000000002b548 V vtable for ndk::BpCInterface<aidl::android::media::IResourceManagerClient>
+000000000002b7f8 V vtable for ndk::BpCInterface<aidl::android::media::IResourceManagerService>
+000000000002b528 V vtable for ndk::SharedRefBase
+000000000002b488 D vtable for aidl::android::media::IResourceManagerClient
+000000000002b430 D vtable for aidl::android::media::BnResourceManagerClient
+000000000002b3e0 D vtable for aidl::android::media::BpResourceManagerClient
+000000000002b6f8 D vtable for aidl::android::media::IResourceManagerService
+000000000002b670 D vtable for aidl::android::media::BnResourceManagerService
+000000000002b5f0 D vtable for aidl::android::media::BpResourceManagerService
+000000000002b4d8 D vtable for aidl::android::media::IResourceManagerClientDefault
+000000000002b778 D vtable for aidl::android::media::IResourceManagerServiceDefault
+000000000002aab8 V vtable for android::SortedVector<android::key_value_pair_t<android::String8, android::String8>>
+000000000002af20 V vtable for android::SortedVector<android::key_value_pair_t<int, unsigned long>>
+000000000002a098 D vtable for android::SharedLibrary
+                 U vtable for android::MediaDrmMetrics
+000000000002a008 D vtable for android::DrmSessionManager
+000000000002ac30 V vtable for android::List<android::Vector<unsigned char>>
+000000000002a0d8 D vtable for android::DrmHal::DrmSessionClient
+000000000002a130 D vtable for android::DrmHal
+000000000002af78 V vtable for android::Vector<android::sp<android::hardware::drm::V1_0::ICryptoFactory>>
+000000000002a048 V vtable for android::Vector<unsigned char>
+000000000002ae90 D vtable for android::CryptoHal
+000000000002a960 V vtable for std::__1::__shared_ptr_pointer<ndk::SharedRefBase*, std::__1::default_delete<ndk::SharedRefBase>, std::__1::allocator<ndk::SharedRefBase>>
+0000000000016ef4 T non-virtual thunk to android::DrmHal::sendKeysChange(android::hardware::hidl_vec<unsigned char> const&, android::hardware::hidl_vec<android::hardware::drm::V1_0::KeyStatus> const&, bool)
+0000000000017374 T non-virtual thunk to android::DrmHal::sendKeysChange_1_2(android::hardware::hidl_vec<unsigned char> const&, android::hardware::hidl_vec<android::hardware::drm::V1_2::KeyStatus> const&, bool)
+0000000000016be0 T non-virtual thunk to android::DrmHal::sendExpirationUpdate(android::hardware::hidl_vec<unsigned char> const&, long)
+0000000000017478 T non-virtual thunk to android::DrmHal::sendSessionLostState(android::hardware::hidl_vec<unsigned char> const&)
+0000000000016ad8 T non-virtual thunk to android::DrmHal::sendEvent(android::hardware::drm::V1_0::EventType, android::hardware::hidl_vec<unsigned char> const&, android::hardware::hidl_vec<unsigned char> const&)
+0000000000015d44 T non-virtual thunk to android::DrmHal::~DrmHal()
+0000000000015ca8 T non-virtual thunk to android::DrmHal::~DrmHal()
+0000000000015d80 T virtual thunk to android::DrmHal::~DrmHal()
+0000000000015cd8 T virtual thunk to android::DrmHal::~DrmHal()
+                 U operator delete[](void*)
+                 U operator delete(void*)
+                 U operator new[](unsigned long)
+                 U operator new(unsigned long)
+                 U __android_log_assert@LIBLOG
+                 U __android_log_error_write@LIBLOG_M
+                 U __android_log_print@LIBLOG
+                 U __assert@LIBC
+                 U __cxa_atexit@LIBC
+                 U __cxa_finalize@LIBC
+                 U __cxa_guard_acquire
+                 U __cxa_guard_release
+                 U __cxa_pure_virtual
+                 U __stack_chk_fail@LIBC
+                 U abort@LIBC
+                 U dlclose@LIBC
+                 U dlerror@LIBC
+                 U dlopen@LIBC
+                 U dlsym@LIBC
+                 U exit@LIBC
+                 U free@LIBC
+                 U malloc@LIBC
+                 U mediametrics_create@LIBMEDIAMETRICS_1
+                 U mediametrics_delete@LIBMEDIAMETRICS_1
+                 U mediametrics_selfRecord@LIBMEDIAMETRICS_1
+                 U mediametrics_setCString@LIBMEDIAMETRICS_1
+                 U mediametrics_setUid@LIBMEDIAMETRICS_1
+                 U memcpy@LIBC
+                 U memmove@LIBC
+                 U memset@LIBC
+                 U property_get
+                 U property_get_bool
+                 U pthread_mutex_destroy@LIBC
+                 U pthread_mutex_init@LIBC
+                 U pthread_mutex_lock@LIBC
+                 U pthread_mutex_unlock@LIBC
+                 U strcmp@LIBC
+                 U strlen@LIBC
+                 U systemTime

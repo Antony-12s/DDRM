@@ -1,0 +1,52 @@
+PROPERTY_vendor_STATUS=0 VALUE=Google
+PROPERTY_version_STATUS=0 VALUE=14.0.0
+PROPERTY_securityLevel_STATUS=0 VALUE=L3
+PROVISION_REQUEST_STATUS=0
+PROVISION_REQUEST_BYTES=915
+PROVISION_URL_PRESENT=true
+LIBRARY_LOADED
+FACTORY_CREATED
+PRIVATE_STORAGE=true
+WIDEVINE_UUID=true
+INVALID_UUID_REJECTED=true
+PLUGIN_STATUS=0
+PLUGIN_CREATED=true
+OPEN_SESSION_STATUS=-2008
+SESSION_ID_BYTES=0
+CLOSE_SESSION_ATTEMPTED=false
+CLOSE_SESSION_STATUS=0
+Netflix license and playback are not tested.
+linker: Warning: failed to find generated linker configuration from "/linkerconfig/ld.config.txt"
+WARNING: linker: Warning: failed to find generated linker configuration from "/linkerconfig/ld.config.txt"
+09-29 05:35:26.789     1     1 D WVCdm   : Instantiating CDM.
+09-29 05:35:26.821     1     1 I WVCdm   : [cdm_engine.cpp(481):QueryStatus] CdmEngine::QueryStatus
+09-29 05:35:26.915     1     8 I WVCdm   : [(0):] Level3 Library 7283 Apr 20 2019 10:13:27
+09-29 05:35:27.014     1     8 W WVCdm   : [file_store.cpp(156):Open] File::Open: fopen failed: 2, No such file or directory
+09-29 05:35:27.058     1     8 W WVCdm   : [file_store.cpp(156):Open] File::Open: fopen failed: 2, No such file or directory
+09-29 05:35:27.133     1     1 I WVCdm   : [oemcrypto_adapter_dynamic.cpp(573):Initialize] L3 Initialized. Trying L1.
+09-29 05:35:27.144     1     1 W WVCdm   : [oemcrypto_adapter_dynamic.cpp(584):Initialize] Could not load liboemcrypto.so. Falling back to L3.  dlopen failed: library "liboemcrypto.so" not found
+09-29 05:35:27.163     1     1 I WVCdm   : [(0):] L3 Terminate.
+09-29 05:35:27.171     1     1 I WVCdm   : [cdm_engine.cpp(481):QueryStatus] CdmEngine::QueryStatus
+09-29 05:35:27.180     1     9 I WVCdm   : [(0):] Level3 Library 7283 Apr 20 2019 10:13:27
+09-29 05:35:27.252     1     1 I WVCdm   : [oemcrypto_adapter_dynamic.cpp(573):Initialize] L3 Initialized. Trying L1.
+09-29 05:35:27.255     1     1 W WVCdm   : [oemcrypto_adapter_dynamic.cpp(584):Initialize] Could not load liboemcrypto.so. Falling back to L3.  dlopen failed: library "liboemcrypto.so" not found
+09-29 05:35:27.279     1     1 I WVCdm   : [(0):] L3 Terminate.
+09-29 05:35:27.280     1     1 I WVCdm   : [cdm_engine.cpp(111):OpenSession] CdmEngine::OpenSession
+09-29 05:35:27.290     1    10 I WVCdm   : [(0):] Level3 Library 7283 Apr 20 2019 10:13:27
+09-29 05:35:27.359     1     1 I WVCdm   : [oemcrypto_adapter_dynamic.cpp(573):Initialize] L3 Initialized. Trying L1.
+09-29 05:35:27.362     1     1 W WVCdm   : [oemcrypto_adapter_dynamic.cpp(584):Initialize] Could not load liboemcrypto.so. Falling back to L3.  dlopen failed: library "liboemcrypto.so" not found
+09-29 05:35:27.363     1     1 D WVCdm   : [crypto_session.cpp(668):Open] CryptoSession::Open: Lock: requested_security_level: Default
+09-29 05:35:27.378     1     1 W WVCdm   : [device_files.cpp(1196):RetrieveHashedFile] DeviceFiles::RetrieveHashedFile: /private/cdm/IDM10000/L3/usgtable.bin does not exist
+09-29 05:35:27.382     1     1 W WVCdm   : [file_store.cpp(156):Open] File::Open: fopen failed: 2, No such file or directory
+09-29 05:35:27.389     1     1 W WVCdm   : [file_store.cpp(156):Open] File::Open: fopen failed: 2, No such file or directory
+09-29 05:35:27.461     1     1 W WVCdm   : [device_files.cpp(1196):RetrieveHashedFile] DeviceFiles::RetrieveHashedFile: /private/cdm/IDM10000/L3/cert.bin does not exist
+09-29 05:35:27.484     1     1 I WVCdm   : [(0):] L3 Terminate.
+09-29 05:35:27.488     1     1 I WVCdm   : [cdm_engine.cpp(772):GetProvisioningRequest] CdmEngine::GetProvisioningRequest
+09-29 05:35:27.494     1    11 I WVCdm   : [(0):] Level3 Library 7283 Apr 20 2019 10:13:27
+09-29 05:35:27.547     1     1 I WVCdm   : [oemcrypto_adapter_dynamic.cpp(573):Initialize] L3 Initialized. Trying L1.
+09-29 05:35:27.550     1     1 W WVCdm   : [oemcrypto_adapter_dynamic.cpp(584):Initialize] Could not load liboemcrypto.so. Falling back to L3.  dlopen failed: library "liboemcrypto.so" not found
+09-29 05:35:27.583     1     1 D WVCdm   : [crypto_session.cpp(668):Open] CryptoSession::Open: Lock: requested_security_level: Default
+09-29 05:35:28.139     1     1 I WVCdm   : [(0):] L3 Terminate.
+09-29 05:35:28.146     1     1 D RefBase : RefBase: Explicit destruction, weak count = 0 (in 0xb4007377da80ebc0)
+09-29 05:35:28.147     1     1 W RefBase : CallStack::getCurrentInternal not linked, returning null
+09-29 05:35:28.147     1     1 W RefBase : CallStack::logStackInternal not linked

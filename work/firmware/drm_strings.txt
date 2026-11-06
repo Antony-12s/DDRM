@@ -1,0 +1,135 @@
+lib/libwvhidl.so
+libprotobuf-cpp-lite-3.9.1.so
+L3 Terminate without initialize.
+Could not initialize L1. Falling Back to L3.
+Test code. User requested falling back to L3
+FORCE_LEVEL3_OEMCRYPTO
+GetWVCdmVersion failed
+Could not load %s. Falling back to L3.  %s
+Could not load L1 %s.
+WidevineCdmVersion
+liboemcrypto.so
+OEMCrypto_GetCurrentSRMVersion not implemented
+Could not find %s. Falling Back to L3.
+Could not open %s. Falling Back to L3.
+GetWVCdmVersion
+App requested L1 security on a non-L1 device.
+L3 Terminate.
+Could NOT install root key from %s. Falling Back to L3.
+Properties::GetWVCdmVersion: Invalid parameter
+securityLevel
+L3 has leaked memory.
+L3 Initialized. Trying L1.
+liboemcrypto.so is version %d, not %d. Falling Back to L3.
+Previous L3 Init failed.
+Bad Level 1 Root of Trust. Falling Back to L3.
+16.0.0
+OEMCrypto version (L3 security level): %s.%s
+L1 library not specified. Falling back to L3
+Installed bad key from %s. Falling Back to L3.
+1.3.6.1.4.1.11129.4.1.1
+WidevineCdmVersion
+[O9L31a
+
+lib64/libwvhidl.so
+WidevineCdmVersion
+CdmEngine::QueryStatus: GetWVCdmVersion failed
+1.3.6.1.4.1.11129.4.1.1
+OEMCrypto_GetCurrentSRMVersion fails with %d
+Test code. User requested falling back to L3
+L3 Initialized. Trying L1.
+L1 library not specified. Falling back to L3
+Could not load %s. Falling back to L3.  %s
+Previous L3 Init failed.
+FORCE_LEVEL3_OEMCRYPTO
+Could not load L1 %s. Falling Back to L3.
+Could not initialize L1. Falling Back to L3.
+liboemcrypto.so is version %d, not %d. Falling Back to L3.
+Bad Level 1 Keybox. Falling Back to L3.
+Could not find %s. Falling Back to L3.
+Could not open %s. Falling Back to L3.
+Could NOT install keybox from %s. Falling Back to L3.
+GetWVCdmVersion
+Properties::GetWVCdmVersion: Invalid parameter
+liboemcrypto.so
+securityLevel
+App requested L1 security on a non-L1 device.
+L3 has leaked memory.
+L3 Terminate.
+L3 Terminate without initialize.
+14.0.0
+.%.-.3.7.9.?.W.[.o.y.
+SSL3_EXT_INVALID_SERVERNAME
+Mv>Q-SnL1
+A'\L11<m<hs-J
+DL1XHH
+L3Bc C
+I4M>L3
+
+lib/mediadrm/libwvdrmengine.so
+libprotobuf-cpp-lite-3.9.1.so
+L3 Terminate without initialize.
+Could not initialize L1. Falling Back to L3.
+Test code. User requested falling back to L3
+FORCE_LEVEL3_OEMCRYPTO
+GetWVCdmVersion failed
+Could not load %s. Falling back to L3.  %s
+Could not load L1 %s.
+WidevineCdmVersion
+liboemcrypto.so
+OEMCrypto_GetCurrentSRMVersion not implemented
+Could not find %s. Falling Back to L3.
+Could not open %s. Falling Back to L3.
+GetWVCdmVersion
+App requested L1 security on a non-L1 device.
+L3 Terminate.
+Could NOT install root key from %s. Falling Back to L3.
+Properties::GetWVCdmVersion: Invalid parameter
+securityLevel
+L3 has leaked memory.
+L3 Initialized. Trying L1.
+liboemcrypto.so is version %d, not %d. Falling Back to L3.
+Previous L3 Init failed.
+Bad Level 1 Root of Trust. Falling Back to L3.
+16.0.0
+OEMCrypto version (L3 security level): %s.%s
+L1 library not specified. Falling back to L3
+Installed bad key from %s. Falling Back to L3.
+1.3.6.1.4.1.11129.4.1.1
+WidevineCdmVersion
+[O9L31a
+
+lib64/mediadrm/libwvdrmengine.so
+WidevineCdmVersion
+CdmEngine::QueryStatus: GetWVCdmVersion failed
+1.3.6.1.4.1.11129.4.1.1
+OEMCrypto_GetCurrentSRMVersion fails with %d
+Test code. User requested falling back to L3
+L3 Initialized. Trying L1.
+L1 library not specified. Falling back to L3
+Could not load %s. Falling back to L3.  %s
+Previous L3 Init failed.
+FORCE_LEVEL3_OEMCRYPTO
+Could not load L1 %s. Falling Back to L3.
+Could not initialize L1. Falling Back to L3.
+liboemcrypto.so is version %d, not %d. Falling Back to L3.
+Bad Level 1 Keybox. Falling Back to L3.
+Could not find %s. Falling Back to L3.
+Could not open %s. Falling Back to L3.
+Could NOT install keybox from %s. Falling Back to L3.
+GetWVCdmVersion
+Properties::GetWVCdmVersion: Invalid parameter
+liboemcrypto.so
+securityLevel
+App requested L1 security on a non-L1 device.
+L3 has leaked memory.
+L3 Terminate.
+L3 Terminate without initialize.
+14.0.0
+.%.-.3.7.9.?.W.[.o.y.
+SSL3_EXT_INVALID_SERVERNAME
+Mv>Q-SnL1
+A'\L11<m<hs-J
+DL1XHH
+L3Bc C
+I4M>L3
